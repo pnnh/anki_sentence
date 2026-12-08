@@ -1,0 +1,49 @@
+data/review_35b/merge_20261208_01/backup/data_packs_final_coll_make.jsonl
+  s_9aefe4a2760245::t_e9460868d851ed 1-20
+data/review_35b/merge_20261208_01/backup/data_packs_final_discourse_at_least.jsonl
+  s_9aefe4a2760245::t_deb879292dc93c 1-20
+data/review_35b/merge_20261208_01/backup/data_packs_final_func_offers.jsonl
+  s_9aefe4a2760245::t_9116651d471dc6 1-20
+data/review_35b/merge_20261208_01/backup/data_packs_final_phrasal_calm_down.jsonl
+  s_9aefe4a2760245::t_c69ed0d15dc8ab 1-20
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_directions.jsonl
+  s_9aefe4a2760245::t_45758e4e3728e8 1-131
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_doctor_pharmacy.jsonl
+  s_9aefe4a2760245::t_79ad6f43989612 1-167
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_food_delivery.jsonl
+  s_9aefe4a2760245::t_9e8a0294b8daa1 1-144
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_hotel.jsonl
+  s_9aefe4a2760245::t_f9b9aaf3ba0ee4 1-158
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_online_shopping.jsonl
+  s_9aefe4a2760245::t_d5f61315551277 1-176
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_phone_internet.jsonl
+  s_9aefe4a2760245::t_18691c5bf112f4 1-119
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_phone_service.jsonl
+  s_9aefe4a2760245::t_d65d8fff89a91e 1-150
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_public_transport.jsonl
+  s_9aefe4a2760245::t_a524ac90c91b53 1-160
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_renting_repair.jsonl
+  s_9aefe4a2760245::t_80c6b3e1a14754 1-150
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_restaurant.jsonl
+  s_9aefe4a2760245::t_b2b02e908b7fcf 1-190
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_socializing.jsonl
+  s_9aefe4a2760245::t_315ecf55d2d497 1-165
+data/review_35b/merge_20261208_01/backup/data_sentences_polished_supermarket.jsonl
+  s_9aefe4a2760245::t_221835d7478940 1-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "20e3a607324149ab86937be9e5028465460f0514",
+  "prompts": {},
+  "sessions": {
+    "s_9aefe4a2760245": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "48d90204-caa4-4c1c-8d56-1c633be7693d",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
