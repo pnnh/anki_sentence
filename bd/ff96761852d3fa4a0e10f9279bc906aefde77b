@@ -1,0 +1,16 @@
+docs/plan/2026-11-20-35b-review.md
+  h_6465a203f88bd5 5,476
+docs/plan/2026-11-20-backlog.md
+  h_6465a203f88bd5 51,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bdff96761852d3fa4a0e10f9279bc906aefde77b",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
