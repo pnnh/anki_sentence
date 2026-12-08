@@ -1,0 +1,50 @@
+{
+  "batch": "merge_20261208_02",
+  "authorization": {
+    "user_message": "仅本地正式合入（推荐）",
+    "scope": "仅本地正式数据合入：#150 改写中文并换新 UID、#231 英文与 pattern/标签改为 mixed_conditional；运行测试与库级校验。",
+    "excluded": [
+      "Anki 写入/原位更新",
+      "Git 提交/推送",
+      "tag/Release",
+      "AnkiWeb 同步",
+      "新增/删除笔记",
+      "调度/模板修改",
+      "模型调用"
+    ]
+  },
+  "source_run": "data/review_35b/scan_20261208_01",
+  "source_report": "reports/review_35b_scan_run_20261208_01",
+  "items": [
+    {
+      "audit_id": 150,
+      "uid_before": "phone_service-9789c9f105",
+      "uid_after": "phone_service-7490e4e64f",
+      "zh_before": "你们有这个颜色的黑色吗？",
+      "zh_after": "你们这款有黑色的吗？",
+      "en_before": {
+        "data/sentences/phone_service.jsonl": "Do you have this color in black?",
+        "data/sentences_polished/phone_service.jsonl": "Do you have this item in black?"
+      },
+      "en_after": "Do you have this model in black?",
+      "reason": "中文“这个颜色的黑色”歧义；按“这款商品有没有黑色”改写中文并换新 UID。"
+    },
+    {
+      "audit_id": 231,
+      "uid": "grammar_third_conditional-b2018725ad",
+      "pattern_before": "third_conditional",
+      "pattern_after": "mixed_conditional",
+      "tags_before": [
+        "pack::grammar",
+        "pattern::third_conditional"
+      ],
+      "tags_after": [
+        "pack::grammar",
+        "pattern::mixed_conditional"
+      ],
+      "en_before": "If I had taken an umbrella when I went out, I wouldn't have caught a cold now.",
+      "en_after": "If I had taken an umbrella when I went out, I wouldn't be sick now.",
+      "reason": "中文是过去条件 + 现在结果；按混合条件句处理并修正英文时间语义。"
+    }
+  ]
+}

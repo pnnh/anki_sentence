@@ -1,0 +1,30 @@
+{
+  "batch": "merge_20261208_02",
+  "precondition": "仅本地回滚；回滚前确认每个 target 的当前哈希等于 expected_after。",
+  "restore": [
+    {
+      "target": "data/sentences/phone_service.jsonl",
+      "backup": "data/review_35b/merge_20261208_02/backup/data_sentences_phone_service.jsonl",
+      "expected_after": "db0497078ec06e374117a869aa487d999d3efe0e3428a2832a1e8f227dc58af1",
+      "restore_to": "4c9c2e23367011b07ddc2797e4fd241d73416d86a2fcdbc7e053938eb4ae409b"
+    },
+    {
+      "target": "data/sentences_polished/phone_service.jsonl",
+      "backup": "data/review_35b/merge_20261208_02/backup/data_sentences_polished_phone_service.jsonl",
+      "expected_after": "2379903daec7d1116ee119b3884c76e50004a127a3afe760e9dd92c944fc8a02",
+      "restore_to": "bc07a67228633d4a470e0933f240db827bdd94412dcd606146561503cf6a6520"
+    },
+    {
+      "target": "data/packs/final/grammar_third_conditional.jsonl",
+      "backup": "data/review_35b/merge_20261208_02/backup/data_packs_final_grammar_third_conditional.jsonl",
+      "expected_after": "8685c874ce2797e61781287ae31f6837aeb3ce6a82e495370ef8a009e9d48acc",
+      "restore_to": "c21a35cbaa8fefe0a3d550e7b4b86183d3944ee3b517753992784e92114a5616"
+    },
+    {
+      "target": "data/packs/overrides.json",
+      "backup": "data/review_35b/merge_20261208_02/backup/data_packs_overrides.json",
+      "expected_after": "5e54fa1d7b5e8478b62c152e1370863e303e5c21b4b490e4baa45d425e2d24be",
+      "restore_to": "2a64926076f5652a061d469a31847e7c1c17e7332e34fbc67d0edba463a76c25"
+    }
+  ]
+}

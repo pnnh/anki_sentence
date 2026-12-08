@@ -1,0 +1,93 @@
+{
+  "batch": "merge_20261208_02",
+  "authorization": "仅本地正式合入（推荐）",
+  "scope_completed": "本地正式数据合入、测试与库级校验",
+  "not_done": [
+    "Anki 写入/原位更新",
+    "Git 提交/推送",
+    "tag/Release"
+  ],
+  "structural": {
+    "changed_files": 4,
+    "base_records": 3692,
+    "pack_records": 2980,
+    "total_records": 6672,
+    "uid_change": {
+      "old": "phone_service-9789c9f105",
+      "new": "phone_service-7490e4e64f"
+    },
+    "pattern_change": {
+      "uid": "grammar_third_conditional-b2018725ad",
+      "old": "third_conditional",
+      "new": "mixed_conditional"
+    },
+    "unchanged_except_target_fields": true,
+    "uid_unique": true,
+    "new_en_no_exact_duplicate": true,
+    "new_en_max_similarity": {
+      "150": 0.756,
+      "231": 0.633
+    }
+  },
+  "tests": {
+    "unittest": 77,
+    "result": "OK"
+  },
+  "pattern_verify": {
+    "dir": "data/packs/final",
+    "passed": 2980,
+    "total": 2980
+  },
+  "qc": {
+    "base": {
+      "records": 3692,
+      "errors": 0,
+      "warnings": 279,
+      "report": "reports/review_35b_merge_20261208_02/qc_base/qc_report.md"
+    },
+    "packs": {
+      "records": 2980,
+      "errors": 0,
+      "warnings": 189,
+      "report": "reports/review_35b_merge_20261208_02/qc_packs/qc_report.md"
+    }
+  },
+  "coverage": {
+    "records": 6672,
+    "question_ratio": 0.55,
+    "gate_group": "新生活场景",
+    "gate_ratio": 0.32,
+    "report": "reports/review_35b_merge_20261208_02/coverage/coverage.md"
+  },
+  "anki_unchanged": [
+    {
+      "uid": "phone_service-9789c9f105",
+      "note_id": 1794969579899,
+      "chinese": "你们有这个颜色的黑色吗？",
+      "english": "Do you have this item in black?",
+      "tags": [
+        "micro::phone_service::call_company",
+        "phase::2",
+        "scene::phone_service",
+        "src::qwen2.5-7b",
+        "uid::phone_service-9789c9f105"
+      ]
+    },
+    {
+      "uid": "grammar_third_conditional-b2018725ad",
+      "note_id": 1795139624957,
+      "chinese": "要是出门时带上伞，现在就不会感冒了。",
+      "english": "If I had taken an umbrella when I went out, I wouldn't have caught a cold now.",
+      "tags": [
+        "micro::grammar_third_conditional::regret",
+        "pack::grammar",
+        "pattern::third_conditional",
+        "phase::6",
+        "scene::grammar_third_conditional",
+        "src::qwen2.5-7b",
+        "uid::grammar_third_conditional-b2018725ad"
+      ]
+    }
+  ],
+  "git_head": "bdff967"
+}
