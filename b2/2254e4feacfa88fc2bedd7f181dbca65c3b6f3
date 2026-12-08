@@ -1,0 +1,70 @@
+data/packs/final/grammar_third_conditional.jsonl
+  h_6465a203f88bd5 14
+data/packs/overrides.json
+  h_6465a203f88bd5 555-558
+data/review_35b/merge_20261120_02/applied.json
+  h_6465a203f88bd5 1-95
+data/review_35b/merge_20261120_02/approval.json
+  h_6465a203f88bd5 1-87
+data/review_35b/merge_20261120_02/backup/data_packs_final_grammar_third_conditional.jsonl
+  h_6465a203f88bd5 1-20
+data/review_35b/merge_20261120_02/backup/data_packs_overrides.json
+  h_6465a203f88bd5 1-940
+data/review_35b/merge_20261120_02/backup/data_sentence_overrides.json
+  h_6465a203f88bd5 1-48
+data/review_35b/merge_20261120_02/backup/data_sentences_courier.jsonl
+  h_6465a203f88bd5 1-130
+data/review_35b/merge_20261120_02/backup/data_sentences_polished_car_parking.jsonl
+  h_6465a203f88bd5 1-111
+data/review_35b/merge_20261120_02/backup/data_sentences_polished_courier.jsonl
+  h_6465a203f88bd5 1-130
+data/review_35b/merge_20261120_02/backup/data_sentences_polished_shopping_clothes.jsonl
+  h_6465a203f88bd5 1-192
+data/review_35b/merge_20261120_02/backup/data_sentences_polished_sightseeing.jsonl
+  h_6465a203f88bd5 1-148
+data/review_35b/merge_20261120_02/backup/data_sentences_polished_taxi.jsonl
+  h_6465a203f88bd5 1-135
+data/review_35b/merge_20261120_02/before_hashes.txt
+  h_6465a203f88bd5 1-9
+data/review_35b/merge_20261120_02/publish_journal.jsonl
+  h_6465a203f88bd5 1-10
+data/review_35b/merge_20261120_02/rollback.json
+  h_6465a203f88bd5 1-71
+data/sentence_overrides.json
+  h_6465a203f88bd5 47-53
+data/sentences/courier.jsonl
+  h_6465a203f88bd5 92
+data/sentences_polished/car_parking.jsonl
+  h_6465a203f88bd5 47
+data/sentences_polished/courier.jsonl
+  h_6465a203f88bd5 92,97
+data/sentences_polished/shopping_clothes.jsonl
+  h_6465a203f88bd5 136
+data/sentences_polished/sightseeing.jsonl
+  h_6465a203f88bd5 64
+data/sentences_polished/taxi.jsonl
+  h_6465a203f88bd5 30
+docs/plan/2026-11-20-35b-review.md
+  h_6465a203f88bd5 5,73,82,94,100,279,360-416
+docs/plan/2026-11-20-backlog.md
+  h_6465a203f88bd5 5,51,63-68,70,93
+scripts/generate_packs.py
+  h_6465a203f88bd5 766-773
+scripts/pack_patterns.py
+  h_6465a203f88bd5 443-451,615,800,858
+scripts/test_finalize_overrides.py
+  h_6465a203f88bd5 1-74
+scripts/test_pack_patterns.py
+  h_6465a203f88bd5 54-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b22254e4feacfa88fc2bedd7f181dbca65c3b6f3",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
