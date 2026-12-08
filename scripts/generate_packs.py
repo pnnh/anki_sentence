@@ -763,7 +763,14 @@ def finalize(args):
             rec["en"] = new
             rec["polish_reverted"] = False
         override = overrides.get(uid)
-        if override:
+        if isinstance(override, dict):
+            rec["en"] = override["en"]
+            rec["manual_override"] = True
+            if override.get("pattern"):
+                rec["pattern"] = override["pattern"]
+                rec["tags"] = [t for t in rec["tags"] if not t.startswith("pattern::")] \
+                    + [f"pattern::{override['pattern']}"]
+        elif override:
             rec["en"] = override
             rec["manual_override"] = True
         path = out_dir / f"{rec['scene']}.jsonl"

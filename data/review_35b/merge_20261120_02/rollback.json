@@ -1,0 +1,71 @@
+{
+  "batch": "merge_20261120_02",
+  "precondition": "须另行授权；回滚前核对 git status 并确认每个文件实时哈希等于 publish_journal 的 after 值，否则停止",
+  "restore": [
+    {
+      "target": "data/sentences_polished/courier.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentences_polished_courier.jsonl",
+      "expected_after": "124914e9f82758130151f34f62216a938710a8a97cd371ce4efd3814d084a3e7",
+      "restore_to": "3631722eff5eb34868c7d44f8f9f2009e06f5e690c141216379877c4bc8c2608"
+    },
+    {
+      "target": "data/sentences_polished/shopping_clothes.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentences_polished_shopping_clothes.jsonl",
+      "expected_after": "5abba4fdc2717e6e61565f227151d3f618f59a7b0d68d352ae10c14a81154650",
+      "restore_to": "af4e9bd4ff109b81135a9279b554b84140229f76b77beb3c1caadfef2117e179"
+    },
+    {
+      "target": "data/sentences_polished/taxi.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentences_polished_taxi.jsonl",
+      "expected_after": "b04a7b62499908ba3fa76bb38f74e0013ef62303f00f50ac112a6ad07fdcfb1c",
+      "restore_to": "d68339d2d16fd3f05ce889cb7126246874bec5260c94846989985ac277cab7e6"
+    },
+    {
+      "target": "data/sentences_polished/courier.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentences_polished_courier.jsonl",
+      "expected_after": "ea1dab3fd46cee9ddc72f8ab382aeb73ecc8e60b79d20713a761e2f6570710b0",
+      "restore_to": "124914e9f82758130151f34f62216a938710a8a97cd371ce4efd3814d084a3e7"
+    },
+    {
+      "target": "data/sentences/courier.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentences_courier.jsonl",
+      "expected_after": "35595be326a94c7400556f7368cc87d3132be5a9440fbb663a5755b50d4d7241",
+      "restore_to": "8c5c98e6a7984c65aa5d9a5fb72c8b5669c70a3a16e29f64995cae394d5b3197"
+    },
+    {
+      "target": "data/sentences_polished/sightseeing.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentences_polished_sightseeing.jsonl",
+      "expected_after": "8d7054b036e03873ac009b81a10dd21f61f053878505e63cefd51cfdf2d38e70",
+      "restore_to": "b6a91bef3f1ad9629559aa9455021bcb8c97d681bd9f374e210f1896f5f6aa34"
+    },
+    {
+      "target": "data/sentences_polished/car_parking.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentences_polished_car_parking.jsonl",
+      "expected_after": "3c584c63dfc43fc12fc073f8a3c9f0ae7c6bbe0f4d140436170080dda2b3ae48",
+      "restore_to": "91ad5a3efa552c6297c80289dc1c10b851eaa28f102d83034dfccbc61cbf343d"
+    },
+    {
+      "target": "data/packs/final/grammar_third_conditional.jsonl",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_packs_final_grammar_third_conditional.jsonl",
+      "expected_after": "c21a35cbaa8fefe0a3d550e7b4b86183d3944ee3b517753992784e92114a5616",
+      "restore_to": "8e36023e323c65cf6dfa18c4633678a1a6314386533cfc2b69e5bf3d2d6aa421"
+    },
+    {
+      "target": "data/sentence_overrides.json",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_sentence_overrides.json",
+      "expected_after": "4fe30a1c09589668f40301205247dede648fd6aa782e4c2e86efeb813d7fbb0c",
+      "restore_to": "c4e014b73811f36c3b66c8fdf41f4be09e322e1623b5ab59853fdb2b01d84381"
+    },
+    {
+      "target": "data/packs/overrides.json",
+      "backup": "data/review_35b/merge_20261120_02/backup/data_packs_overrides.json",
+      "expected_after": "62c4814394a240990cecfce772c4c6c6c1c3e48b7b0968ca5d288e56847752ad",
+      "restore_to": "d590fc9a6292cc061c628ec17a95e17fab14727465ea0a25ee748ca0c189bc61"
+    }
+  ],
+  "notes": [
+    "data/sentence_overrides.json 回滚会同时移除本批 6 条基础 override；data/packs/overrides.json 回滚会把 grammar_third_conditional-4a51c73596 恢复为字符串旧英文。",
+    "代码改动（mixed_conditional 校验、finalize dict override）可独立保留；回滚数据后 verify 仍应 2980/2980。",
+    "若 Anki 已按新 UID 迁移，回滚数据前需先另行处理 Anki 身份，否则会出现孤儿映射。"
+  ]
+}

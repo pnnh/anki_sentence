@@ -552,7 +552,10 @@
   "grammar_tag_questions-39a963a889": "You do speak English, don't you?",
   "grammar_tag_questions-3e109d59af": "You've already eaten, haven't you?",
   "grammar_tag_questions-51b6659232": "It was you who closed the window, right?",
-  "grammar_third_conditional-4a51c73596": "If we hadn't left the keys at home, we would have gotten in by now.",
+  "grammar_third_conditional-4a51c73596": {
+    "en": "If we hadn't left the keys at home, we could get in now.",
+    "pattern": "mixed_conditional"
+  },
   "grammar_third_conditional-8b65054084": "If I had known there would be a traffic jam, I would have taken the subway.",
   "grammar_third_conditional-c5f51d172b": "If I had reviewed more regularly, I would have done better on this exam.",
   "grammar_third_conditional-d093de547f": "If I had left ten minutes earlier yesterday, I wouldn't have been late.",

@@ -440,6 +440,15 @@ def passes_en(pattern, en):
     if pattern == "third_conditional":
         return bool(re.search(r"\bif\b", n)) and bool(re.search(r"\bhad\s+\w+", n)) \
             and bool(re.search(r"\bwould(?: not)?\s+have\s+\w+", n))
+    if pattern == "mixed_conditional":
+        return bool(re.search(r"\bif\b", n)) \
+            and bool(re.search(
+                r"\bhad\s+(?:not\s+|never\s+)?"
+                r"(left|lost|taken|gone|been|done|seen|met|eaten|paid|found|known|told|"
+                r"said|bought|chosen|caught|forgotten|gotten|got|come|begun|run|"
+                r"\w{3,}ed|\w{3,}en)\b", n)) \
+            and bool(re.search(r"\b(would|could|might)\s+(?:not\s+)?(?!have\b|not\b)\w+", n)) \
+            and not re.search(r"\b(would|could|might)\s+(?:not\s+)?have\s+\w+", n)
     if pattern == "quantifiers":
         return bool(re.search(
             r"\b(some|any|many|much|a few|a little|a lot of|lots of|enough|"
@@ -603,6 +612,7 @@ ZH_CHECKS = {
     "present_continuous": r"(正在|正|在).{0,10}(呢|着|做|看|等|听|吃|写|打|修|开会|忙|下|刮|找|跑|接|哭|玩|洗|用|学|说)|现在.{0,12}(在|正)",
     "past_perfect": r"(已经|早就|之前|那时|等到|发现|才想起|才想到).{0,26}(了|过)|到.{0,12}的时候",
     "third_conditional": r"(如果|要是).{0,34}(就|早就).{0,14}(会|不会|能|就)",
+    "mixed_conditional": r"(如果|要是|当初|当时).{0,34}(现在|这会儿|今天|如今).{0,14}(会|不会|能|不能|不用|就)",
     "quantifiers": r"(一些|一点|一点儿|很多|许多|不少|几个|够|太多|太少|没什么|有些|大量|多少)",
     "prepositions_time": r"(在|到|从).{0,8}(早上|上午|中午|下午|晚上|夜里|周末|星期|周一|周二|周三|周四|周五|周六|周日|春天|夏天|秋天|冬天|半夜)|(在|到|从).{0,8}[一二三四五六七八九十0-9]{1,2}月|(周一|周二|周三|周四|周五|周六|周日|周末|春天|夏天|秋天|冬天).{0,12}(见面|开会|出发|回来|去|很)|(早上|下午|晚上).{0,12}(去|见面|开会|出发|回来)",
     "question_words": r"(什么|哪里|哪儿|谁|为什么|怎么|几点|哪个|哪些|多少|多久|多远|什么时候)",
@@ -787,6 +797,7 @@ LABELS = {
     "present_continuous": "am/is/are + verb-ing (an action happening now)",
     "past_perfect": "had + past participle (an action before another past action)",
     "third_conditional": "if + had + past participle, would have + past participle",
+    "mixed_conditional": "if + had + past participle (past condition), would/could/might + base verb (present result)",
     "quantifiers": "a quantifier such as some, any, many, much, a few, a little, enough",
     "prepositions_time": "in/on/at + a time expression (at 7, on Monday, in the morning)",
     "question_words": "a wh-question starting with what, where, when, who, why, how, or which",
@@ -844,6 +855,7 @@ ZH_HINTS = {
     "present_continuous": "现在正在…… / 正在……呢 / 这会儿在……",
     "past_perfect": "到……的时候，已经……了 / 早就……了 / 才发现……",
     "third_conditional": "如果当时……，就……了 / 要是……，早就……",
+    "mixed_conditional": "如果当时……，现在就……了 / 要是……，现在就不会……",
     "quantifiers": "一些、一点儿、很多、几个、够、太多、太少",
     "prepositions_time": "在……点 / 在星期…… / 在……月 / 在早上、下午、晚上",
     "question_words": "什么、哪里、谁、为什么、怎么、几点、哪个",

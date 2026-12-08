@@ -1,0 +1,87 @@
+{
+  "batch": "merge_20261120_02",
+  "authorization": {
+    "user_choice": "本地合入全部 7 条（推荐）",
+    "scope": "仅本地正式数据、override 与回归；不包含 Anki 写入、Git 提交推送或发布",
+    "intent_confirmations": {
+      "courier-95c5e767c4": "卖家补发",
+      "shopping_clothes-baf428db6d": "放进烘干机",
+      "taxi-dd18cb0fa7": "学校附近有车可接人",
+      "courier-91fe2e1627": "原意不确定；用户同意改中文为“能优先给我送吗？晚点时间家里没有人。”，助手建议更顺的“能优先给我送吗？晚点家里就没人了。”并在合入前提交给用户，用户选择合入全部 7 条",
+      "sightseeing-6378ce3871": "相机直接放在地上不稳，需要三脚架",
+      "car_parking-8b616a013d": "无人值守自助缴费",
+      "grammar_third_conditional-4a51c73596": "保留“现在”的结果，学习目标调整为混合条件句"
+    }
+  },
+  "items": [
+    {
+      "uid": "courier-95c5e767c4",
+      "file": "data/sentences_polished/courier.jsonl",
+      "zh": "可以补寄吗？",
+      "old_en": "Can I resend it?",
+      "new_en": "Can you send a replacement?",
+      "kind": "correction"
+    },
+    {
+      "uid": "shopping_clothes-baf428db6d",
+      "file": "data/sentences_polished/shopping_clothes.jsonl",
+      "zh": "烘干衣架上的衣服可以吗？",
+      "old_en": "Can I dry this on a hanger?",
+      "new_en": "Can the clothes on the hanger go in the dryer?",
+      "kind": "correction"
+    },
+    {
+      "uid": "taxi-dd18cb0fa7",
+      "file": "data/sentences_polished/taxi.jsonl",
+      "zh": "学校那边有车吗？",
+      "old_en": "Do you have a car for the school?",
+      "new_en": "Are there any cars available near the school?",
+      "kind": "correction"
+    },
+    {
+      "uid": "courier-91fe2e1627",
+      "new_uid": "courier-b2f830678a",
+      "file": "data/sentences_polished/courier.jsonl",
+      "raw_file": "data/sentences/courier.jsonl",
+      "old_zh": "家里没人，能优先给我送吗？",
+      "zh": "能优先给我送吗？晚点家里就没人了。",
+      "user_wording_zh": "能优先给我送吗？晚点时间家里没有人。",
+      "user_wording_uid": "courier-85f0e86826",
+      "old_en": "Can you deliver it first since no one's home?",
+      "new_en": "Can you deliver mine first? No one will be home later.",
+      "kind": "chinese_rewrite_new_uid"
+    },
+    {
+      "uid": "sightseeing-6378ce3871",
+      "file": "data/sentences_polished/sightseeing.jsonl",
+      "zh": "这个位置不稳，能用下三脚架吗？",
+      "old_en": "The ground is uneven, can I use a tripod?",
+      "new_en": "The camera isn't steady on the ground. Can I use a tripod?",
+      "kind": "correction"
+    },
+    {
+      "uid": "car_parking-8b616a013d",
+      "file": "data/sentences_polished/car_parking.jsonl",
+      "zh": "这附近有无人收费的车位吗？",
+      "old_en": "Are there any self-parking spots nearby?",
+      "new_en": "Are there any unattended self-pay parking spots nearby?",
+      "kind": "correction"
+    },
+    {
+      "uid": "grammar_third_conditional-4a51c73596",
+      "file": "data/packs/final/grammar_third_conditional.jsonl",
+      "zh": "如果钥匙没忘在家里，我们现在就能进门了。",
+      "old_en": "If we hadn't left the keys at home, we would have gotten in by now.",
+      "new_en": "If we hadn't left the keys at home, we could get in now.",
+      "old_pattern": "third_conditional",
+      "new_pattern": "mixed_conditional",
+      "kind": "correction_retarget"
+    }
+  ],
+  "excluded": [
+    "Anki 更新（含新 UID 卡的中文/uid 标签/映射迁移、混合条件句卡的 pattern 标签）",
+    "git commit/push",
+    "tag/Release",
+    "下一批模型审校"
+  ]
+}
