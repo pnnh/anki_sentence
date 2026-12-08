@@ -1,0 +1,44 @@
+data/packs/final/grammar_third_conditional.jsonl
+  h_6465a203f88bd5 10
+data/packs/overrides.json
+  h_6465a203f88bd5 575-578
+data/review_35b/merge_20261208_02/applied.json
+  h_6465a203f88bd5 1-55
+data/review_35b/merge_20261208_02/approval.json
+  h_6465a203f88bd5 1-50
+data/review_35b/merge_20261208_02/backup/data_packs_final_grammar_third_conditional.jsonl
+  h_6465a203f88bd5 1-20
+data/review_35b/merge_20261208_02/backup/data_packs_overrides.json
+  h_6465a203f88bd5 1-966
+data/review_35b/merge_20261208_02/backup/data_sentences_phone_service.jsonl
+  h_6465a203f88bd5 1-150
+data/review_35b/merge_20261208_02/backup/data_sentences_polished_phone_service.jsonl
+  h_6465a203f88bd5 1-150
+data/review_35b/merge_20261208_02/before_hashes.txt
+  h_6465a203f88bd5 1-4
+data/review_35b/merge_20261208_02/publish_journal.jsonl
+  h_6465a203f88bd5 1-4
+data/review_35b/merge_20261208_02/rollback.json
+  h_6465a203f88bd5 1-30
+data/review_35b/merge_20261208_02/verification.json
+  h_6465a203f88bd5 1-93
+data/sentences/phone_service.jsonl
+  h_6465a203f88bd5 16
+data/sentences_polished/phone_service.jsonl
+  h_6465a203f88bd5 16
+docs/plan/2026-11-20-35b-review.md
+  h_6465a203f88bd5 5,94,471-478,481-483,487
+docs/plan/2026-11-20-backlog.md
+  h_6465a203f88bd5 51,75-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0067c089437f99da56e9dd5f13b23b004f077dd6",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
