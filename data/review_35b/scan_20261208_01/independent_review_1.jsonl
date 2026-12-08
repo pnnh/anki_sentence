@@ -1,0 +1,88 @@
+{"audit_id": 2, "uid": "emergencies-3e62f9ff2a", "baseline_verdict": "issue", "reason": "两个独立分句仅用逗号连接，属逗号拼接，应加连词或分号。", "preferred_en": "I have a headache and need to see a doctor.", "issue_type": ["grammar"]}
+{"audit_id": 7, "uid": "food_delivery-c798e888c7", "baseline_verdict": "issue", "reason": "中文明确问的是“配送费”能否退，英文只说退整单款项，遗漏了费用对象。", "preferred_en": "Can I get the delivery fee refunded if I cancel?", "issue_type": ["meaning"]}
+{"audit_id": 8, "uid": "phone_service-4012c739a3", "baseline_verdict": "issue", "reason": "中文是客服还没来（接听/上线），英文译成“还没打电话”，加入了中文没有的回电含义。", "preferred_en": "Why hasn't customer service come on the line yet?", "issue_type": ["meaning"]}
+{"audit_id": 10, "uid": "public_transport-4ac125f20d", "baseline_verdict": "good", "reason": "求助指路的疑问句自然，换乘口的询问功能完整。", "preferred_en": "", "issue_type": []}
+{"audit_id": 11, "uid": "school-eb6749b9c1", "baseline_verdict": "good", "reason": "借用小号充电器的请求完整自然，前置原因是语境信息，可省略。", "preferred_en": "", "issue_type": []}
+{"audit_id": 12, "uid": "restaurant-658874795a", "baseline_verdict": "good", "reason": "Where is the waiter 是英语中表达催促服务员的地道说法，交际功能一致。", "preferred_en": "", "issue_type": []}
+{"audit_id": 15, "uid": "food_delivery-675fb3ee8c", "baseline_verdict": "good", "reason": "两问都保留了，问进度译为 What's the update 自然对应。", "preferred_en": "", "issue_type": []}
+{"audit_id": 17, "uid": "online_shopping-43b0c7fa1e", "baseline_verdict": "good", "reason": "退款未到的催促问句准确自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 18, "uid": "online_shopping-72e0770aa1", "baseline_verdict": "good", "reason": "包裹未到的疑问句与中文一致。", "preferred_en": "", "issue_type": []}
+{"audit_id": 19, "uid": "doctor_pharmacy-d7806af96f", "baseline_verdict": "good", "reason": "询问其他付款方式，含义与语域都恰当。", "preferred_en": "", "issue_type": []}
+{"audit_id": 20, "uid": "food_delivery-76af366bf4", "baseline_verdict": "good", "reason": "my order 与“这个订单”指代一致，问句自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 21, "uid": "food_delivery-89c5985134", "baseline_verdict": "good", "reason": "身体不适与少送的要求都保留，后接 please 的请求句自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 22, "uid": "doctor_pharmacy-9553c0768a", "baseline_verdict": "good", "reason": "今天的用药需求与快点拿药的请求都体现在 quickly today 中，意思完整。", "preferred_en": "", "issue_type": []}
+{"audit_id": 23, "uid": "phone_service-d6c76adc26", "baseline_verdict": "good", "reason": "催寄本月账单的请求清楚自然，账单未到是语境前提。", "preferred_en": "", "issue_type": []}
+{"audit_id": 24, "uid": "food_delivery-9f1f52866c", "baseline_verdict": "good", "reason": "改到晚点送的请求保留，原时间不合适的含义由 later 承载。", "preferred_en": "", "issue_type": []}
+{"audit_id": 25, "uid": "doctor_pharmacy-2102b11566", "baseline_verdict": "issue", "reason": "“先”指先于其他流程取药，“我这次来”指本次就诊，英文用 now 丢掉了先后顺序与本次限定。", "preferred_en": "Can I get the medicine first this time?", "issue_type": ["meaning"]}
+{"audit_id": 26, "uid": "renting_repair-757f4b0b1f", "baseline_verdict": "issue", "reason": "居委会是居民委员会，不是邻居，请求对象被译错。", "preferred_en": "Should we ask the residents' committee for help?", "issue_type": ["meaning"]}
+{"audit_id": 27, "uid": "online_shopping-a4dbf8d160", "baseline_verdict": "good", "reason": "询问使用方法的请求自然准确。", "preferred_en": "", "issue_type": []}
+{"audit_id": 28, "uid": "shopping_clothes-1c39ec9a74", "baseline_verdict": "issue", "reason": "“显不显老”问的是会不会让人显老，英文改问衣服是否过时，还加了 too 的判断。", "preferred_en": "Does this make me look old?", "issue_type": ["meaning"]}
+{"audit_id": 29, "uid": "online_shopping-be4604c380", "baseline_verdict": "good", "reason": "询问包裹到达时间的问句准确自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 30, "uid": "sightseeing-46a54d8abb", "baseline_verdict": "good", "reason": "places good for kids 自然对应“适合带孩子的地方”。", "preferred_en": "", "issue_type": []}
+{"audit_id": 31, "uid": "taxi-5b66e9522f", "baseline_verdict": "good", "reason": "堵车时问其他路线，other ways to go 地道且含义一致。", "preferred_en": "", "issue_type": []}
+{"audit_id": 32, "uid": "food_delivery-bb87f08440", "baseline_verdict": "good", "reason": "询问更快的配送方式，问句与含义都准确。", "preferred_en": "", "issue_type": []}
+{"audit_id": 33, "uid": "phone_service-c9391fb8da", "baseline_verdict": "good", "reason": "没听清的说明自然，that 已指代对方刚说的话。", "preferred_en": "", "issue_type": []}
+{"audit_id": 34, "uid": "courier-d8a755b33d", "baseline_verdict": "good", "reason": "要求快点送达的请求自然准确。", "preferred_en": "", "issue_type": []}
+{"audit_id": 35, "uid": "doctor_pharmacy-03bf82f8e8", "baseline_verdict": "good", "reason": "复诊语境下 other treatments 已隐含除现有用药外的其他疗法。", "preferred_en": "", "issue_type": []}
+{"audit_id": 36, "uid": "taxi-f62c3a525f", "baseline_verdict": "good", "reason": "询问附近停车处的问句自然，含义完整。", "preferred_en": "", "issue_type": []}
+{"audit_id": 37, "uid": "renting_repair-7924d7a74b", "baseline_verdict": "good", "reason": "询问其他缴费方式，payment methods 与“交费方式”对应。", "preferred_en": "", "issue_type": []}
+{"audit_id": 38, "uid": "taxi-01f71dd2a1", "baseline_verdict": "good", "reason": "询问更近停车处的问句自然，比较级使用正确。", "preferred_en": "", "issue_type": []}
+{"audit_id": 39, "uid": "online_shopping-9849bd7031", "baseline_verdict": "good", "reason": "修改送货时间的请求准确自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 40, "uid": "food_delivery-bd66cd737e", "baseline_verdict": "good", "reason": "催快送的请求自然准确。", "preferred_en": "", "issue_type": []}
+{"audit_id": 42, "uid": "sightseeing-e2f994838b", "baseline_verdict": "issue", "reason": "中文只要求暂停讲解，英文说暂停整个游览，请求对象被扩大。", "preferred_en": "Can you pause your explanation for a moment?", "issue_type": ["meaning"]}
+{"audit_id": 43, "uid": "public_transport-daf51df9ac", "baseline_verdict": "good", "reason": "指路请求转成疑问句更礼貌，功能与含义不变。", "preferred_en": "", "issue_type": []}
+{"audit_id": 44, "uid": "hotel-a6173ba59c", "baseline_verdict": "good", "reason": "要求加床的问句可理解且自然，数量由 a bed 体现。", "preferred_en": "", "issue_type": []}
+{"audit_id": 45, "uid": "supermarket-62c9a9d041", "baseline_verdict": "issue", "reason": "shut down 指停业倒闭，问营业结束时间应用 close。", "preferred_en": "When does the convenience store close at night?", "issue_type": ["collocation"]}
+{"audit_id": 47, "uid": "renting_repair-ef85df5536", "baseline_verdict": "good", "reason": "询问维修费用的省略问句在口语中自然常用。", "preferred_en": "", "issue_type": []}
+{"audit_id": 48, "uid": "doctor_pharmacy-ea1704f90f", "baseline_verdict": "good", "reason": "检查总价的问句准确，in total 对应“一共”。", "preferred_en": "", "issue_type": []}
+{"audit_id": 49, "uid": "hotel-df3c966e0c", "baseline_verdict": "good", "reason": "请人打扫房间的请求自然，房间脏是语境前提。", "preferred_en": "", "issue_type": []}
+{"audit_id": 50, "uid": "banking-84a703a05f", "baseline_verdict": "issue", "reason": "此语境 exchange 需要宾语，缺 it 使问句读起来不完整。", "preferred_en": "Can I exchange it the next day?", "issue_type": ["naturalness"]}
+{"audit_id": 51, "uid": "weather_smalltalk-df69a90b48", "baseline_verdict": "good", "reason": "询问今天是否需要涂防晒，问句准确自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 53, "uid": "shopping_clothes-50dc36b622", "baseline_verdict": "good", "reason": "要大一号并问有无，口语中两分句用逗号连接自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 54, "uid": "school-ce26a689a1", "baseline_verdict": "good", "reason": "can take 已表达人数上限，问容量含义完整。", "preferred_en": "", "issue_type": []}
+{"audit_id": 56, "uid": "courier-514bb448f7", "baseline_verdict": "issue", "reason": "rush reship 不是自然搭配，英语一般说 reship it urgently。", "preferred_en": "Can you reship it urgently?", "issue_type": ["naturalness"]}
+{"audit_id": 57, "uid": "supermarket-411ac986b5", "baseline_verdict": "good", "reason": "要求用塑料袋装的请求准确自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 59, "uid": "socializing-370a1dd1be", "baseline_verdict": "good", "reason": "告别场景下用一般疑问句问对方是否需要东西，交际功能与中文一致，主语省略也未造成误解。", "preferred_en": "", "issue_type": []}
+{"audit_id": 60, "uid": "supermarket-54daa116ac", "baseline_verdict": "issue", "reason": "以塑料袋作“被收费”的主语不符合英语习惯，收费对象应是人，需改为顾客作主语的问句。", "preferred_en": "Will I be charged for plastic bags?", "issue_type": ["naturalness"]}
+{"audit_id": 61, "uid": "doctor_pharmacy-a1c660a160", "baseline_verdict": "good", "reason": "条件“这种药没有的话”用 if 从句保留，疑问功能与“别的药”含义均在，英文可懂且自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 62, "uid": "shopping_clothes-56c5f69ed5", "baseline_verdict": "good", "reason": "服装店指着商品讲价，this shirt 与原句“这件衣服”在场景中基本对应，疑问与“便宜点”含义保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 63, "uid": "doctor_pharmacy-a29ad8f2b6", "baseline_verdict": "good", "reason": "药房语境中被动问句询问服药时间，二选一疑问结构与中文完全对应。", "preferred_en": "", "issue_type": []}
+{"audit_id": 64, "uid": "restaurant-770080dc62", "baseline_verdict": "good", "reason": "问是否有素菜推荐，疑问功能与“推荐”含义保留，veggie dish recommendations 虽口语化但可懂。", "preferred_en": "", "issue_type": []}
+{"audit_id": 65, "uid": "supermarket-7b418c661f", "baseline_verdict": "issue", "reason": "询问袋子厚度是固有属性，用 will 预测“会很薄”不符合英语表达习惯，应用一般现在时询问现状。", "preferred_en": "Are the plastic bags very thin?", "issue_type": ["naturalness"]}
+{"audit_id": 67, "uid": "taxi-268fbf9765", "baseline_verdict": "good", "reason": "“路边停车”译为 park on the side of this road，请求许可的疑问功能与对象均保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 68, "uid": "shopping_clothes-024010b549", "baseline_verdict": "good", "reason": "问是否有礼品包装服务，疑问功能与“服务”含义完整，虽略省冠词但不影响准确性。", "preferred_en": "", "issue_type": []}
+{"audit_id": 72, "uid": "doctor_pharmacy-569da136d0", "baseline_verdict": "good", "reason": "药店出示药名问拼写是否正确，this 在场景中指向明确，是非问句功能保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 75, "uid": "public_transport-4c562207db", "baseline_verdict": "good", "reason": "问何时恢复运行，when 疑问与 service resume 含义准确对应，表达自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 76, "uid": "socializing-442112a771", "baseline_verdict": "good", "reason": "先问对方是否喜欢旅行再说自己也很喜欢，问句加陈述的两句结构与语义都保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 77, "uid": "car_parking-addf77925e", "baseline_verdict": "good", "reason": "问能否在此短暂停车，for a bit 对应“临时”，询问许可的交际功能一致。", "preferred_en": "", "issue_type": []}
+{"audit_id": 78, "uid": "shopping_clothes-4dc2d2a6c8", "baseline_verdict": "good", "reason": "问“我穿哪个尺码”，What size should I wear 直接对应，说话角色与疑问功能保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 79, "uid": "restaurant-c0ad4f57a8", "baseline_verdict": "good", "reason": "“这道菜怎么读”实指菜名发音，英文把 the name of this dish 补明，含义更清楚且不增信息。", "preferred_en": "", "issue_type": []}
+{"audit_id": 80, "uid": "courier-f034084a63", "baseline_verdict": "good", "reason": "问如何填写收件人地址，how 疑问、对象与收件人角色均保留，write 在此可接受。", "preferred_en": "", "issue_type": []}
+{"audit_id": 82, "uid": "supermarket-f87935e5d8", "baseline_verdict": "issue", "reason": "中文是询问“要不要”分开包，英文 Can you... 变成请求对方分开包，疑问性质与说话意图发生改变。", "preferred_en": "Do these fragile items need to be packed separately?", "issue_type": ["function"]}
+{"audit_id": 83, "uid": "hotel-d558c812e8", "baseline_verdict": "issue", "reason": "check in luggage 指值机托运，与酒店“寄存行李”含义不同，需改为 leave/store luggage。", "preferred_en": "Can I leave my luggage here?", "issue_type": ["meaning"]}
+{"audit_id": 84, "uid": "taxi-2a4e82c460", "baseline_verdict": "good", "reason": "问里程费如何计算收取，calculate 与 distance fee 对应含义，疑问结构一致。", "preferred_en": "", "issue_type": []}
+{"audit_id": 85, "uid": "school-fef81d2996", "baseline_verdict": "good", "reason": "问请假时间能否延长，被动疑问保留“能不能”的询问功能，对象为请假时长，含义完整。", "preferred_en": "", "issue_type": []}
+{"audit_id": 86, "uid": "phone_internet-800656323b", "baseline_verdict": "good", "reason": "网络拥堵用 congested 描述可接受，why 疑问与“这么堵”程度含义均保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 87, "uid": "shopping_clothes-479768b9ff", "baseline_verdict": "good", "reason": "问能否试穿这件衣服，try on 分词结构正确，请求许可的功能与对象保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 89, "uid": "cafe_fastfood-7cd003f811", "baseline_verdict": "good", "reason": "问能否消毒杯子，sanitize 对应“消毒”，请求功能与对象（杯子）保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 90, "uid": "public_transport-023b24882e", "baseline_verdict": "good", "reason": "问能否给点免费饮用水，free 与 water 含义保留，请求功能一致，稍显冗余但自然。", "preferred_en": "", "issue_type": []}
+{"audit_id": 91, "uid": "online_shopping-889174e2de", "baseline_verdict": "good", "reason": "问这款新衣服有无优惠券，coupon for this new shirt 与疑问功能对应，场景内可接受。", "preferred_en": "", "issue_type": []}
+{"audit_id": 92, "uid": "shopping_clothes-812652d55e", "baseline_verdict": "issue", "reason": "英语不把 Salesperson 直接作呼语称呼对方，需用 Excuse me 一类礼貌开场，称呼方式不自然。", "preferred_en": "Excuse me, what do you think of this?", "issue_type": ["naturalness"]}
+{"audit_id": 93, "uid": "taxi-a9c1d124a9", "baseline_verdict": "good", "reason": "问交通何时好转，when 疑问与“能好”含义保留，表达可懂。", "preferred_en": "", "issue_type": []}
+{"audit_id": 94, "uid": "doctor_pharmacy-bf8ab4fcab", "baseline_verdict": "good", "reason": "问该药医保能否报销，被动疑问保留“能否报销”，insurance 对应医保，含义完整。", "preferred_en": "", "issue_type": []}
+{"audit_id": 95, "uid": "socializing-94d5785292", "baseline_verdict": "good", "reason": "问聚会主题，What's the theme of the party 与中文完全对应，问句功能保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 96, "uid": "courier-c337d655a1", "baseline_verdict": "good", "reason": "问地址应如何写，should I write 保留征询语气，对象与疑问功能一致。", "preferred_en": "", "issue_type": []}
+{"audit_id": 97, "uid": "shopping_clothes-00d9ec5e23", "baseline_verdict": "good", "reason": "问能否便宜点，this 指当前商品，请求讲价功能保留，口语化但可懂。", "preferred_en": "", "issue_type": []}
+{"audit_id": 98, "uid": "phone_internet-72996de248", "baseline_verdict": "good", "reason": "问能否试用你们的卡，try out 动副结构正确，请求功能与对象保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 99, "uid": "school-c5c9ff3e61", "baseline_verdict": "good", "reason": "问能否延长请假时长，extend the duration of my leave 准确自然，角色和请求功能保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 100, "uid": "office-042088a9d6", "baseline_verdict": "good", "reason": "问会议地点，Where's the meeting location 虽略冗余但自然，疑问对象保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 101, "uid": "socializing-56bbe48162", "baseline_verdict": "good", "reason": "问聚会地点在哪里，party location 对应“聚会地点”，疑问功能完整。", "preferred_en": "", "issue_type": []}
+{"audit_id": 102, "uid": "school-f89a8eb55b", "baseline_verdict": "good", "reason": "问这节课在哪上，Where do we have this class 保留 we 的说话群体视角，含义一致。", "preferred_en": "", "issue_type": []}
+{"audit_id": 103, "uid": "phone_service-089b27452b", "baseline_verdict": "good", "reason": "问能否提供解决方案，give me a solution 与“提供个解决方案”对应，请求功能保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 104, "uid": "sightseeing-4c230a229a", "baseline_verdict": "issue", "reason": "中文要求暂停的是“讲解”，英文 pause the tour 变成了暂停整个游览，对象含义被替换。", "preferred_en": "Can you pause the commentary?", "issue_type": ["meaning"]}
+{"audit_id": 105, "uid": "courier-0d70ce763a", "baseline_verdict": "good", "reason": "问包裹需要用什么包装，What should I pack it with 保留询问包装材料的功能。", "preferred_en": "", "issue_type": []}
+{"audit_id": 106, "uid": "airport-123a354ebb", "baseline_verdict": "good", "reason": "问航班为何延误，our flight 在乘客语境中自然，why 疑问与延误含义保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 107, "uid": "school-ccd7ba704f", "baseline_verdict": "issue", "reason": "中文问的是书放在哪里（状态），英文 Where did you put... 变成追问对方此前的动作并引入“你”，语义与功能偏移。", "preferred_en": "Where is this book kept?", "issue_type": ["meaning"]}
+{"audit_id": 110, "uid": "emergencies-3e8a725dd0", "baseline_verdict": "good", "reason": "问失物招领处在哪里，Where's the lost and found 是自然固定表达，问句功能保留。", "preferred_en": "", "issue_type": []}
+{"audit_id": 112, "uid": "hotel-bcf8249520", "baseline_verdict": "good", "reason": "问有无免费自助早餐，free buffet breakfast 与存在疑问句结构完全对应。", "preferred_en": "", "issue_type": []}
+{"audit_id": 113, "uid": "doctor_pharmacy-d7aefdb3b0", "baseline_verdict": "good", "reason": "药店指药问品牌，What's the brand of this 在语境中指向明确，疑问功能保留。", "preferred_en": "", "issue_type": []}

@@ -1,0 +1,258 @@
+{
+  "batch": "merge_20261208_01",
+  "precondition": "须另行授权；回滚前确认每次实时哈希等于 expected_after，否则停止",
+  "restore": [
+    {
+      "target": "data/packs/final/coll_make.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_coll_make.jsonl",
+      "expected_after": "818e492eb80c9482845e20ce01b1c9911536eba05e464748cf25eacf72bff7fa",
+      "restore_to": "5f8ed80c13192c7e112d2bf4da296e18e865b883198063901d88b5d1040c99ec"
+    },
+    {
+      "target": "data/packs/final/discourse_at_least.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_discourse_at_least.jsonl",
+      "expected_after": "e96fabc05903adfa9a4ccf08b0f56e742c35810d46a4c77773413f141b7f5cd9",
+      "restore_to": "1d63c4888d87ec2649f87ce95f6ba626999ed0ef9854f930ad9a9b1e3bc20f17"
+    },
+    {
+      "target": "data/packs/final/discourse_turns_out.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_discourse_turns_out.jsonl",
+      "expected_after": "796f2490f973181aae7af3c5044d626c90e0ad3f57212e63b99ee875543945be",
+      "restore_to": "6eb756f16b0b4e7529da9951119a84fe85fe82f593f92f17d8db283f665fe07e"
+    },
+    {
+      "target": "data/packs/final/func_clarification.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_func_clarification.jsonl",
+      "expected_after": "93e9ebfabfbd3cf67ce97792286e3ecf00ce035a29e1443e82a9049ffbd87380",
+      "restore_to": "07b20e06cbfb830c4617e964ace3449f68f55528038028b1256c2d84c72ae03c"
+    },
+    {
+      "target": "data/packs/final/func_complaints.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_func_complaints.jsonl",
+      "expected_after": "3eef26bb9aab040be0fd6ea41e5d3d8220165ad0a5c161e08b8a06f332c38861",
+      "restore_to": "2f1f82288b870b34221dd797a783e9ed51c14742e8f801c452ce413b584af70f"
+    },
+    {
+      "target": "data/packs/final/func_offers.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_func_offers.jsonl",
+      "expected_after": "8f501147cc11f003011c2d925d51202a3c721bf2bbee5b8f1d6a616c6f2fcd7f",
+      "restore_to": "4ebf7b9770e78923ec77f41741a504ceb04b327b72690ddcf4cd0305c96ca4d1"
+    },
+    {
+      "target": "data/packs/final/func_refusal.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_func_refusal.jsonl",
+      "expected_after": "1fafbd93fbb6c4113d94ad3b1226eb696fbbe0a15597d85f1a924dccac07a073",
+      "restore_to": "a556a4cdcec2f5e90c5aee48b568a52d0e035ebd874a163a6e49d311bcb29761"
+    },
+    {
+      "target": "data/packs/final/func_suggestions.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_func_suggestions.jsonl",
+      "expected_after": "fb6d39e21354badbc64d8c03285e342cffa662878b428d9962eae05e6f36e524",
+      "restore_to": "07ac627f6db9a493b90f53f0ac96e1faf72892dd2a03079b4a57aa18fb53c608"
+    },
+    {
+      "target": "data/packs/final/grammar_future_will.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_grammar_future_will.jsonl",
+      "expected_after": "3910714750fcd494dcc652b9be1ac3e936b7f73b9d4fc6616f08bb125f385cc4",
+      "restore_to": "109daee4d1736bac144d8e81c11fae8a0b17d330fbd206a251401b47a7f428f7"
+    },
+    {
+      "target": "data/packs/final/grammar_indirect_questions.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_grammar_indirect_questions.jsonl",
+      "expected_after": "7d69dfe4b72260dbf174d503f7f4fd227d35ae35d9e152829c30181873888d72",
+      "restore_to": "f6d74f31aa0eb091d2bea4fa4f2a4ef7b308d46c937423a46d35c5e5d10b3c3f"
+    },
+    {
+      "target": "data/packs/final/grammar_passive.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_grammar_passive.jsonl",
+      "expected_after": "a3916e99cda649ae1b20bc759a78b4d94762eb88ccb4ec0f2249f708088e3890",
+      "restore_to": "eaa641901f69702521cf8ff3b6020323360efab0a4322867348d06a8a90d34af"
+    },
+    {
+      "target": "data/packs/final/grammar_present_perfect.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_grammar_present_perfect.jsonl",
+      "expected_after": "5b6e7677caea89d55618b7f75236d81d963c49ee1d37489abccac648227717ca",
+      "restore_to": "68f12ca508365b49498a0fcfa6e189fd31d562eb438e3b1404aa8c0bddba01ef"
+    },
+    {
+      "target": "data/packs/final/grammar_so_such.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_grammar_so_such.jsonl",
+      "expected_after": "1b0323133ba1ed34202893b8d7b72cb6810d02816c4c6031fa187f86aee1a8b9",
+      "restore_to": "568f314d5d3f43120f7bc21b258ab07685a3f25cf367e5b9ce26d1c60c65c468"
+    },
+    {
+      "target": "data/packs/final/grammar_tag_questions.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_grammar_tag_questions.jsonl",
+      "expected_after": "d5bd8eeb64732caa22d6422102236cbf4629d2ccfa49c46141f4765e418f4288",
+      "restore_to": "8268894823884c7e655ed5ac8e2436a57ab1737446c9512a75f4bed13d1b0525"
+    },
+    {
+      "target": "data/packs/final/grammar_too_enough.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_grammar_too_enough.jsonl",
+      "expected_after": "445b0429f1317aa24052de147faf5baa22094885ba9ef33835adf8f61b3c30e8",
+      "restore_to": "6ce03ef51055621c455b4a7c4b7b18bade92391bf251c17bbb814bbd34c97f07"
+    },
+    {
+      "target": "data/packs/final/phrasal_calm_down.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_phrasal_calm_down.jsonl",
+      "expected_after": "3b64c94f3e5112fd2ec659a7e93df042e2b6eeccad48e361398fe0bd820477eb",
+      "restore_to": "27337ce44a8877c859e7b216e2903553c17de6c7e41d6d48e15f65af1f1878cd"
+    },
+    {
+      "target": "data/packs/final/phrasal_get_up.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_phrasal_get_up.jsonl",
+      "expected_after": "301aaa953cce181218d95a3c0c7cac56bd911157d357762ea7a74cce5bf29b8d",
+      "restore_to": "0eaee02a184266be573bcaa299a23871bba0f0b102260267507bb5d212f47181"
+    },
+    {
+      "target": "data/packs/final/phrasal_work_out.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_phrasal_work_out.jsonl",
+      "expected_after": "7a843f0eb7ef5c99f739a023b4d470ca97dac0b6b0afa9d996b259792eaf6c6b",
+      "restore_to": "9c7d2c4db2130e4eee293c47c1271586f5e42a7a529775225ec5202076130667"
+    },
+    {
+      "target": "data/packs/final/word_pairs_see_look_watch.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_word_pairs_see_look_watch.jsonl",
+      "expected_after": "e671cac02130c0421c6641092954b93e6785a36d3dafb6a762ac9e605dbe15be",
+      "restore_to": "5f320e58cfb7c977b9eaa88e46f0b1f691e2582995647cbdccf136fbec185833"
+    },
+    {
+      "target": "data/packs/final/word_pairs_speak_talk.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_final_word_pairs_speak_talk.jsonl",
+      "expected_after": "72596691c3d89d34a526428bc292c05af39622542b924b81ab11fbb6c8cd0694",
+      "restore_to": "2411269c717e7cd7ed7f89fe38f5deec5b58aa09f0c0ebbf13d107e602bdf2bf"
+    },
+    {
+      "target": "data/packs/overrides.json",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_packs_overrides.json",
+      "expected_after": "2a64926076f5652a061d469a31847e7c1c17e7332e34fbc67d0edba463a76c25",
+      "restore_to": "62c4814394a240990cecfce772c4c6c6c1c3e48b7b0968ca5d288e56847752ad"
+    },
+    {
+      "target": "data/sentence_overrides.json",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentence_overrides.json",
+      "expected_after": "b6b1601c16999246b50e33be86a8bc9760dfc676a063eddfe5d630fa071541e7",
+      "restore_to": "4fe30a1c09589668f40301205247dede648fd6aa782e4c2e86efeb813d7fbb0c"
+    },
+    {
+      "target": "data/sentences_polished/banking.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_banking.jsonl",
+      "expected_after": "89501af5d5b73de202f0f10a3441bb4d608f4747b81e92f420ed820d4b547470",
+      "restore_to": "fdeff16eef2e43e351d695d30c120122b7691ec196a46d3cd6ac257ebe920bf9"
+    },
+    {
+      "target": "data/sentences_polished/car_parking.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_car_parking.jsonl",
+      "expected_after": "a261725c6fc3646d04fc91e92711d0e09664b40ecab22995e136cdea388c4b13",
+      "restore_to": "3c584c63dfc43fc12fc073f8a3c9f0ae7c6bbe0f4d140436170080dda2b3ae48"
+    },
+    {
+      "target": "data/sentences_polished/courier.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_courier.jsonl",
+      "expected_after": "b4738cfd8cd93001a07e9af59e87c5cf972814bd613c5b0866b1e2f09e14c1f0",
+      "restore_to": "ea1dab3fd46cee9ddc72f8ab382aeb73ecc8e60b79d20713a761e2f6570710b0"
+    },
+    {
+      "target": "data/sentences_polished/directions.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_directions.jsonl",
+      "expected_after": "cdf5e5b79d650a8fa5f54c46f669e4e773e7a1daaf7360f8089524d875b290a9",
+      "restore_to": "d7d754258735cdd2cc92c1921bed8c7f1153edbb8f6648ed73dab84fe41361d7"
+    },
+    {
+      "target": "data/sentences_polished/doctor_pharmacy.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_doctor_pharmacy.jsonl",
+      "expected_after": "954fdb0157607f57f1cbdec7f6523cf0285406909e492c4eb67c66191643bf4d",
+      "restore_to": "e6ce1a07d262149d8811596ee48fcebf16d0ce09845751735f3e7c5e8be7c6c2"
+    },
+    {
+      "target": "data/sentences_polished/emergencies.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_emergencies.jsonl",
+      "expected_after": "125b1ddef28ec34c3feccef553755c7349e3d09d8591c3626b1d5d4ffd04b72f",
+      "restore_to": "0a80dc612f91be36beb80a29c327a8cb3af6a23d3edba3cc79f7f6eb9bbb29a5"
+    },
+    {
+      "target": "data/sentences_polished/food_delivery.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_food_delivery.jsonl",
+      "expected_after": "9d9da059c0b799107c94334810e5ab794b6f2fd988711b64b7dc7a91e5d8f172",
+      "restore_to": "149b91ea73909872dd84a15a142294fb91e6da017398ca1a705a3a35c8b5ccdc"
+    },
+    {
+      "target": "data/sentences_polished/hotel.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_hotel.jsonl",
+      "expected_after": "5e3c2b8f57b9f04e230174be658fa9ccadf840dc31416a584c7270ff8eb3855f",
+      "restore_to": "080920a56fc22b3b15f6041fbd8f22a21d25053bf2d4140b8b54d71c87303c58"
+    },
+    {
+      "target": "data/sentences_polished/online_shopping.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_online_shopping.jsonl",
+      "expected_after": "dac47261c7de1fdd42ed07b532ae6ed3538e0ac606d49123f7e019c7771a7ef6",
+      "restore_to": "bc6df81ce104c2b3ec312bb7b0c67e19f90378e7faaf9320f2e5db9e5c0c0e16"
+    },
+    {
+      "target": "data/sentences_polished/phone_internet.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_phone_internet.jsonl",
+      "expected_after": "27973b0d0002b82c84e4de46a6248048bd653e1e99f94441ceb74616675bcf3d",
+      "restore_to": "77db54be176aaebb1eabd76aff05e4c053417f13585b2752fd9092d8b16c3347"
+    },
+    {
+      "target": "data/sentences_polished/phone_service.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_phone_service.jsonl",
+      "expected_after": "bc07a67228633d4a470e0933f240db827bdd94412dcd606146561503cf6a6520",
+      "restore_to": "c78b1710df4e0a534982e931461bd70d3bbe6588d1d174e300f0dd425e84c272"
+    },
+    {
+      "target": "data/sentences_polished/public_transport.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_public_transport.jsonl",
+      "expected_after": "b83ec0dc58d869be90d60c7ff82bb2d4dfedccf8edecceab42ab86878a21b274",
+      "restore_to": "97943617e5916457d48ac056d85760df617822f97eb586a98bf09e50d79e52ad"
+    },
+    {
+      "target": "data/sentences_polished/renting_repair.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_renting_repair.jsonl",
+      "expected_after": "4b738097250f79d604d83ac548d44201b25682fa8fd499c34314af35b038dc09",
+      "restore_to": "07885af764e050174cbe202ba444baf2177e91279bad37937cca14fd9afa6d41"
+    },
+    {
+      "target": "data/sentences_polished/restaurant.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_restaurant.jsonl",
+      "expected_after": "2c57b91ae405f0c0762dd197368ebe996b06f326024972132c97f6fa16a930f3",
+      "restore_to": "02d39b70caf39a7e8f723c2514f2946378d04af28cf270be886caec7f52f8905"
+    },
+    {
+      "target": "data/sentences_polished/school.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_school.jsonl",
+      "expected_after": "bcc0763e467318716c3b3ccd625db352eddbad76e0d89df22ee6664282efd911",
+      "restore_to": "b9463593d405309f0acfdbbd7ef1578280320f731a993689df6ad7cefeea5cf8"
+    },
+    {
+      "target": "data/sentences_polished/shopping_clothes.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_shopping_clothes.jsonl",
+      "expected_after": "a11fa301eec8c86b304ac991c6a8a07422906a7a148367c96bfbae6ab15f9387",
+      "restore_to": "5abba4fdc2717e6e61565f227151d3f618f59a7b0d68d352ae10c14a81154650"
+    },
+    {
+      "target": "data/sentences_polished/sightseeing.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_sightseeing.jsonl",
+      "expected_after": "0258dac832221b573ef5e0cfb920d43e5cfb652f8b30f96dbe7817d9e2933aaa",
+      "restore_to": "8d7054b036e03873ac009b81a10dd21f61f053878505e63cefd51cfdf2d38e70"
+    },
+    {
+      "target": "data/sentences_polished/socializing.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_socializing.jsonl",
+      "expected_after": "d4c0f4dad1272a10058bfc0a76cefd2fff993b8460d10927f6326e6290d33cfc",
+      "restore_to": "9dcef9740a51290e95ebbd0e48d310a3f30371d9f066a075a1b2766d6b0b4227"
+    },
+    {
+      "target": "data/sentences_polished/supermarket.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_supermarket.jsonl",
+      "expected_after": "f41250b1ad263fa3e09c1097324ba8e57aeca4d7f4bce3adf9450b1f1a97bc11",
+      "restore_to": "7e2ce064e74f9adf7ceaf82397cb68722a9cd87a243f6036fe2eec6966a7cb92"
+    },
+    {
+      "target": "data/sentences_polished/taxi.jsonl",
+      "backup": "data/review_35b/merge_20261208_01/backup/data_sentences_polished_taxi.jsonl",
+      "expected_after": "f8fb4484f1d54c7e40fe8544f5cd1bf46aa69a620d73a72eadd57379d9221b9e",
+      "restore_to": "b04a7b62499908ba3fa76bb38f74e0013ef62303f00f50ac112a6ad07fdcfb1c"
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "batch": "merge_20261208_01",
+  "authorization": {
+    "user_message": "执行正式合入、Anki 原位更新、Git 提交推送",
+    "scope": "本地正式数据 70 条英文合入、override 更新、Anki 70 条原位英文更新、Git 提交推送",
+    "excluded": [
+      "tag/Release",
+      "AnkiWeb 同步",
+      "新增/删除笔记",
+      "调度/模板修改",
+      "模型调用",
+      "H1/H2/全量复审"
+    ]
+  },
+  "source_run": "data/review_35b/scan_20261208_01",
+  "source_report": "reports/review_35b_scan_run_20261208_01",
+  "approved_items": 70,
+  "base_items": 44,
+  "pack_items": 26,
+  "deferred": [
+    {
+      "uid": "phone_service-9789c9f105",
+      "audit_id": 150,
+      "reason": "中文“这个颜色的黑色”本身歧义；原文按“这件商品”处理可接受，暂缓不改。"
+    },
+    {
+      "uid": "grammar_third_conditional-b2018725ad",
+      "audit_id": 231,
+      "reason": "中文是混合条件句；改为现在结果会破坏 third_conditional 目标，暂缓，目标是否调整需另行确认。"
+    }
+  ],
+  "items": [
+    {
+      "audit_id": 2,
+      "uid": "emergencies-3e62f9ff2a",
+      "file": "data/sentences_polished/emergencies.jsonl",
+      "zh": "我头疼，需要看医生。",
+      "old_en": "I have a headache, I need to see a doctor.",
+      "new_en": "I have a headache and need to see a doctor.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 7,
+      "uid": "food_delivery-c798e888c7",
+      "file": "data/sentences_polished/food_delivery.jsonl",
+      "zh": "取消订单能退配送费吗？",
+      "old_en": "Can I get a refund if I cancel?",
+      "new_en": "Can I get a refund for the delivery fee if I cancel the order?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 8,
+      "uid": "phone_service-4012c739a3",
+      "file": "data/sentences_polished/phone_service.jsonl",
+      "zh": "这客服怎么还没来？",
+      "old_en": "Why hasn't the customer service called yet?",
+      "new_en": "Why hasn't customer service come on the line yet?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 11,
+      "uid": "school-eb6749b9c1",
+      "file": "data/sentences_polished/school.jsonl",
+      "zh": "充电器没电了，谁有小号的可以借我？",
+      "old_en": "Can someone lend me a small charger?",
+      "new_en": "My charger died. Can anyone lend me a small one?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 22,
+      "uid": "doctor_pharmacy-9553c0768a",
+      "file": "data/sentences_polished/doctor_pharmacy.jsonl",
+      "zh": "我今天还用，能不能快点拿药？",
+      "old_en": "Can I get my medicine quickly today?",
+      "new_en": "I still need it today, can you get the medicine faster?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 23,
+      "uid": "phone_service-d6c76adc26",
+      "file": "data/sentences_polished/phone_service.jsonl",
+      "zh": "这个月的账单还没来，能不能快点？",
+      "old_en": "Can you send this month's bill faster?",
+      "new_en": "I haven't received this month's bill yet; can you send it sooner?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 25,
+      "uid": "doctor_pharmacy-2102b11566",
+      "file": "data/sentences_polished/doctor_pharmacy.jsonl",
+      "zh": "我这次来能不能先拿药？",
+      "old_en": "Can I get the medicine now?",
+      "new_en": "Can I get the medicine first this time?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 26,
+      "uid": "renting_repair-757f4b0b1f",
+      "file": "data/sentences_polished/renting_repair.jsonl",
+      "zh": "我们要不要找居委会帮忙？",
+      "old_en": "Should we ask the neighbors for help?",
+      "new_en": "Should we ask the residents' committee for help?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 28,
+      "uid": "shopping_clothes-1c39ec9a74",
+      "file": "data/sentences_polished/shopping_clothes.jsonl",
+      "zh": "你帮我看看，这件显不显老？",
+      "old_en": "Does this look too old-fashioned?",
+      "new_en": "Does this make me look old?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 33,
+      "uid": "phone_service-c9391fb8da",
+      "file": "data/sentences_polished/phone_service.jsonl",
+      "zh": "刚才您说的我没听清。",
+      "old_en": "I didn't hear that clearly.",
+      "new_en": "I didn't catch what you just said.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 35,
+      "uid": "doctor_pharmacy-03bf82f8e8",
+      "file": "data/sentences_polished/doctor_pharmacy.jsonl",
+      "zh": "除了吃药，还有没有其他治疗方法？",
+      "old_en": "Are there other treatments?",
+      "new_en": "Are there other treatments besides taking medicine?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 38,
+      "uid": "taxi-01f71dd2a1",
+      "file": "data/sentences_polished/taxi.jsonl",
+      "zh": "附近还有没有更近的停车场？",
+      "old_en": "Is there a closer parking spot?",
+      "new_en": "Is there a closer parking lot nearby?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 42,
+      "uid": "sightseeing-e2f994838b",
+      "file": "data/sentences_polished/sightseeing.jsonl",
+      "zh": "你能不能暂停一下讲解？",
+      "old_en": "Can you pause the tour for a moment?",
+      "new_en": "Could you pause your explanation for a moment?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 45,
+      "uid": "supermarket-62c9a9d041",
+      "file": "data/sentences_polished/supermarket.jsonl",
+      "zh": "便利店晚上几点关门？",
+      "old_en": "When does the convenience store shut down at night?",
+      "new_en": "How late is the convenience store open?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 49,
+      "uid": "hotel-df3c966e0c",
+      "file": "data/sentences_polished/hotel.jsonl",
+      "zh": "房间有点脏，能打扫一下吗？",
+      "old_en": "Can you clean the room, please?",
+      "new_en": "The room is a bit dirty. Could you clean it?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 50,
+      "uid": "banking-84a703a05f",
+      "file": "data/sentences_polished/banking.jsonl",
+      "zh": "隔天能兑换吗？",
+      "old_en": "Can I exchange the next day?",
+      "new_en": "Can I exchange it the next day?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 54,
+      "uid": "school-ce26a689a1",
+      "file": "data/sentences_polished/school.jsonl",
+      "zh": "这门课最多能有多少学生？",
+      "old_en": "How many students can take this course?",
+      "new_en": "What's the maximum class size for this course?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 56,
+      "uid": "courier-514bb448f7",
+      "file": "data/sentences_polished/courier.jsonl",
+      "zh": "能不能加急补寄？",
+      "old_en": "Can I get a rush reship?",
+      "new_en": "Can you reship it urgently?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 59,
+      "uid": "socializing-370a1dd1be",
+      "file": "data/sentences_polished/socializing.jsonl",
+      "zh": "需要带点啥？",
+      "old_en": "Do you need anything?",
+      "new_en": "What do I need to bring?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 60,
+      "uid": "supermarket-54daa116ac",
+      "file": "data/sentences_polished/supermarket.jsonl",
+      "zh": "塑料袋会不会收费？",
+      "old_en": "Will plastic bags be charged?",
+      "new_en": "Will I be charged for plastic bags?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 62,
+      "uid": "shopping_clothes-56c5f69ed5",
+      "file": "data/sentences_polished/shopping_clothes.jsonl",
+      "zh": "这件衣服能不能便宜点？",
+      "old_en": "Can this shirt be a little cheaper?",
+      "new_en": "Can you lower the price of this shirt a bit?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 63,
+      "uid": "doctor_pharmacy-a29ad8f2b6",
+      "file": "data/sentences_polished/doctor_pharmacy.jsonl",
+      "zh": "这个药是饭前吃还是饭后吃？",
+      "old_en": "Is this taken before or after meals?",
+      "new_en": "How should I take this medicine, before or after meals?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 65,
+      "uid": "supermarket-7b418c661f",
+      "file": "data/sentences_polished/supermarket.jsonl",
+      "zh": "塑料袋会不会很薄？",
+      "old_en": "Will the plastic bags be thin?",
+      "new_en": "Are the plastic bags very thin?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 72,
+      "uid": "doctor_pharmacy-569da136d0",
+      "file": "data/sentences_polished/doctor_pharmacy.jsonl",
+      "zh": "这个药的拼写是对的吗？",
+      "old_en": "Is this spelled correctly?",
+      "new_en": "Is this medicine spelled correctly?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 82,
+      "uid": "supermarket-f87935e5d8",
+      "file": "data/sentences_polished/supermarket.jsonl",
+      "zh": "这些易碎品要分开包吗？",
+      "old_en": "Can you package these fragile items separately?",
+      "new_en": "Should these fragile items be packed separately?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 83,
+      "uid": "hotel-d558c812e8",
+      "file": "data/sentences_polished/hotel.jsonl",
+      "zh": "我可以寄存我的行李吗？",
+      "old_en": "Can I check in my luggage?",
+      "new_en": "Can I store my luggage?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 85,
+      "uid": "school-fef81d2996",
+      "file": "data/sentences_polished/school.jsonl",
+      "zh": "请假时间能延长吗？",
+      "old_en": "Can the leave time be extended?",
+      "new_en": "Can I have my leave extended?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 91,
+      "uid": "online_shopping-889174e2de",
+      "file": "data/sentences_polished/online_shopping.jsonl",
+      "zh": "这款新衣服有优惠券吗？",
+      "old_en": "Do you have a coupon for this new shirt?",
+      "new_en": "Is there a coupon for this new outfit?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 92,
+      "uid": "shopping_clothes-812652d55e",
+      "file": "data/sentences_polished/shopping_clothes.jsonl",
+      "zh": "店员，你觉得这件怎么样？",
+      "old_en": "Salesperson, what do you think of this?",
+      "new_en": "Excuse me, what do you think of this?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 97,
+      "uid": "shopping_clothes-00d9ec5e23",
+      "file": "data/sentences_polished/shopping_clothes.jsonl",
+      "zh": "这件能便宜点儿吗？",
+      "old_en": "Can this be cheaper?",
+      "new_en": "Can you give me a discount on this?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 104,
+      "uid": "sightseeing-4c230a229a",
+      "file": "data/sentences_polished/sightseeing.jsonl",
+      "zh": "可以暂停讲解吗？",
+      "old_en": "Can you pause the tour?",
+      "new_en": "Can you pause the commentary?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 107,
+      "uid": "school-ccd7ba704f",
+      "file": "data/sentences_polished/school.jsonl",
+      "zh": "这本书在哪儿放着？",
+      "old_en": "Where did you put this book?",
+      "new_en": "Where do you keep this book?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 117,
+      "uid": "phone_internet-df53296b65",
+      "file": "data/sentences_polished/phone_internet.jsonl",
+      "zh": "节假日充值有优惠吗？",
+      "old_en": "Are there any discounts for holidays?",
+      "new_en": "Are there any discounts for top-ups during holidays?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 118,
+      "uid": "shopping_clothes-db1006b032",
+      "file": "data/sentences_polished/shopping_clothes.jsonl",
+      "zh": "姐姐，这件好看吗？",
+      "old_en": "Sister, do you think this looks good?",
+      "new_en": "Excuse me, does this look good on me?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 120,
+      "uid": "public_transport-12cef6b223",
+      "file": "data/sentences_polished/public_transport.jsonl",
+      "zh": "这个班次为什么会延误？",
+      "old_en": "Why is this schedule delayed?",
+      "new_en": "Why is this service delayed?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 128,
+      "uid": "food_delivery-193b94da69",
+      "file": "data/sentences_polished/food_delivery.jsonl",
+      "zh": "晚上七八点能送吗？",
+      "old_en": "Can you deliver at 7 or 8 PM?",
+      "new_en": "Can you deliver between 7 and 8 PM?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 129,
+      "uid": "food_delivery-494b98894e",
+      "file": "data/sentences_polished/food_delivery.jsonl",
+      "zh": "能不能少给我点筷子？",
+      "old_en": "Could you use fewer chopsticks for me?",
+      "new_en": "Could you give me fewer chopsticks?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 131,
+      "uid": "hotel-6c11dca073",
+      "file": "data/sentences_polished/hotel.jsonl",
+      "zh": "可以帮我整理房间吗？",
+      "old_en": "Can you clean my room?",
+      "new_en": "Could you please tidy my room?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 133,
+      "uid": "taxi-7fb070f928",
+      "file": "data/sentences_polished/taxi.jsonl",
+      "zh": "能等一会儿吗？",
+      "old_en": "Can we wait a bit?",
+      "new_en": "Can you wait a moment?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 139,
+      "uid": "restaurant-07d126f3ec",
+      "file": "data/sentences_polished/restaurant.jsonl",
+      "zh": "打包要收钱吗？",
+      "old_en": "Is there a charge for packing?",
+      "new_en": "Is there a charge for takeout containers?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 146,
+      "uid": "online_shopping-0a9a7414dd",
+      "file": "data/sentences_polished/online_shopping.jsonl",
+      "zh": "这优惠券怎么用？能详细说一下吗？",
+      "old_en": "How do I use this coupon? Can you explain?",
+      "new_en": "How do I use this coupon? Can you explain in detail?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 154,
+      "uid": "car_parking-d964c431c6",
+      "file": "data/sentences_polished/car_parking.jsonl",
+      "zh": "这里的无人收费停车怎么样？",
+      "old_en": "How's the self-parking here?",
+      "new_en": "How does the self-service paid parking work here?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 155,
+      "uid": "socializing-b8e800de50",
+      "file": "data/sentences_polished/socializing.jsonl",
+      "zh": "要不周日？或者下周一？",
+      "old_en": "How about Sunday or Monday?",
+      "new_en": "How about Sunday? Or next Monday?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 160,
+      "uid": "directions-c9508d3ee6",
+      "file": "data/sentences_polished/directions.jsonl",
+      "zh": "地铁2号线去市中心怎么换乘？",
+      "old_en": "How do I change to line 2 for the city center?",
+      "new_en": "How do I transfer to Line 2 to get to the city center?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 163,
+      "uid": "func_refusal-bf6f947ffb",
+      "file": "data/packs/final/func_refusal.jsonl",
+      "zh": "这次我恐怕不能加班了，家里有点事。",
+      "old_en": "I can't stay late this time, I have something at home.",
+      "new_en": "I'm afraid I can't work overtime this time; something came up at home.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 164,
+      "uid": "phrasal_calm_down-c7c5c04028",
+      "file": "data/packs/final/phrasal_calm_down.jsonl",
+      "zh": "房间太乱了，你得收拾一下。",
+      "old_en": "The room is too messy, you need to clean up.",
+      "new_en": "The room is too messy; you need to clean up.",
+      "decision": "accept_model",
+      "change_kind": "naturalness"
+    },
+    {
+      "audit_id": 165,
+      "uid": "func_refusal-40aa5e402e",
+      "file": "data/packs/final/func_refusal.jsonl",
+      "zh": "我不方便把车借给你，你看看其他人吧。",
+      "old_en": "I'd rather not lend you my car this time; you should ask someone else.",
+      "new_en": "I'm afraid I can't lend you my car; please check with others.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 167,
+      "uid": "func_offers-802aa37f20",
+      "file": "data/packs/final/func_offers.jsonl",
+      "zh": "你明天有事的话，我可以帮你代班。",
+      "old_en": "Can I help you cover the shift if you have something important tomorrow?",
+      "new_en": "Can I help cover your shift if you're busy tomorrow?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 168,
+      "uid": "grammar_present_perfect-23db3808e2",
+      "file": "data/packs/final/grammar_present_perfect.jsonl",
+      "zh": "我还没吃过这家店，今天想试试。",
+      "old_en": "I've never tried this restaurant, but I want to give it a shot today.",
+      "new_en": "I've never eaten at this restaurant, so I want to try it today.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 169,
+      "uid": "discourse_turns_out-82f239e861",
+      "file": "data/packs/final/discourse_turns_out.jsonl",
+      "zh": "原来他已经结婚了，我还一直以为他是单身。",
+      "old_en": "It turned out he was already married, not single as I thought.",
+      "new_en": "It turned out he's already married; I'd always thought he was single.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 171,
+      "uid": "func_offers-9fda00e293",
+      "file": "data/packs/final/func_offers.jsonl",
+      "zh": "你需要休息的话，我来帮你顶一天班。",
+      "old_en": "Can I help you with your shift if you need to rest?",
+      "new_en": "Let me cover your shift for a day if you need to rest.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 174,
+      "uid": "phrasal_calm_down-84f6c06f3f",
+      "file": "data/packs/final/phrasal_calm_down.jsonl",
+      "zh": "你别急，慢慢说清楚。",
+      "old_en": "Please calm down and explain clearly.",
+      "new_en": "Slow down and explain clearly.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 175,
+      "uid": "word_pairs_see_look_watch-cae4f9021e",
+      "file": "data/packs/final/word_pairs_see_look_watch.jsonl",
+      "zh": "他盯着屏幕不说话。",
+      "old_en": "He looked at the screen without saying a word.",
+      "new_en": "He watched the screen without saying a word.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 178,
+      "uid": "discourse_at_least-b243a84e9c",
+      "file": "data/packs/final/discourse_at_least.jsonl",
+      "zh": "犹豫了很久，最后还是决定不去。",
+      "old_en": "In the end, I decided not to go.",
+      "new_en": "I hesitated for a long time, but in the end I decided not to go.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 179,
+      "uid": "grammar_indirect_questions-117e82a77e",
+      "file": "data/packs/final/grammar_indirect_questions.jsonl",
+      "zh": "我想问这里还招不招人。",
+      "old_en": "I wonder if you still need more staff?",
+      "new_en": "I wonder if you still need more staff.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 194,
+      "uid": "grammar_tag_questions-1aff1cb99e",
+      "file": "data/packs/final/grammar_tag_questions.jsonl",
+      "zh": "我们还要再等一会儿，对吧？",
+      "old_en": "We still have to wait for a while, haven't we?",
+      "new_en": "We still have to wait for a while, don't we?",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 195,
+      "uid": "func_suggestions-a3a29b8616",
+      "file": "data/packs/final/func_suggestions.jsonl",
+      "zh": "你们怎么还不出发，要不我们先走？",
+      "old_en": "You're not ready yet, how about we leave now?",
+      "new_en": "Why haven't you set off yet? How about we go first?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 197,
+      "uid": "func_offers-17a9af6a06",
+      "file": "data/packs/final/func_offers.jsonl",
+      "zh": "看到老人走路吃力，我说我来扶您一把。",
+      "old_en": "I saw the old man struggling to walk, so I asked if he needed a hand.",
+      "new_en": "Seeing the old man struggle to walk, I offered to help him.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 208,
+      "uid": "grammar_passive-ebb567526e",
+      "file": "data/packs/final/grammar_passive.jsonl",
+      "zh": "我的快递不知道被谁拿走了。",
+      "old_en": "My package was taken by someone I don't know.",
+      "new_en": "My package was taken by someone, but I don't know who.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 214,
+      "uid": "func_clarification-9596847f98",
+      "file": "data/packs/final/func_clarification.jsonl",
+      "zh": "你是说这件衣服不含税吗？",
+      "old_en": "Do you mean this shirt is tax-free?",
+      "new_en": "Do you mean this shirt's price doesn't include tax?",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 215,
+      "uid": "grammar_too_enough-7f88c33732",
+      "file": "data/packs/final/grammar_too_enough.jsonl",
+      "zh": "汤不够热，帮我热一下。",
+      "old_en": "The soup isn't hot enough, please heat it up.",
+      "new_en": "The soup isn't hot enough; please heat it up.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 218,
+      "uid": "discourse_at_least-d2f1fe7fa4",
+      "file": "data/packs/final/discourse_at_least.jsonl",
+      "zh": "至少天气不错，今天可以不用带伞。",
+      "old_en": "At least the weather is nice, so you don't need an umbrella.",
+      "new_en": "At least the weather is nice; today I don't need to bring an umbrella.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 223,
+      "uid": "phrasal_get_up-8b0552fac5",
+      "file": "data/packs/final/phrasal_get_up.jsonl",
+      "zh": "昨晚看球赛看到凌晨，早上我还是没起床。",
+      "old_en": "I stayed up late watching a game last night and still didn't wake up this morning.",
+      "new_en": "I watched a game until the small hours and still didn't get up this morning.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 228,
+      "uid": "func_complaints-40f3ce6f78",
+      "file": "data/packs/final/func_complaints.jsonl",
+      "zh": "这个外卖一直送不到，我怕要饿肚子了。",
+      "old_en": "The delivery hasn't arrived yet, I'm worried I'll go hungry.",
+      "new_en": "The delivery hasn't arrived yet; I'm afraid I'll go hungry.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 237,
+      "uid": "grammar_too_enough-f7652dae23",
+      "file": "data/packs/final/grammar_too_enough.jsonl",
+      "zh": "车上的座位不够，有人站着。",
+      "old_en": "There aren't enough seats on the bus, someone is standing.",
+      "new_en": "There aren't enough seats on the bus, so someone is standing.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 238,
+      "uid": "grammar_future_will-b04ee9b3f0",
+      "file": "data/packs/final/grammar_future_will.jsonl",
+      "zh": "后天我会陪孩子去动物园，他期待很久了。",
+      "old_en": "The day after tomorrow I'll take my child to the zoo, he's been looking forward to it.",
+      "new_en": "The day after tomorrow I'll take my child to the zoo, and he's been looking forward to it.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 242,
+      "uid": "coll_make-afbc0d30c9",
+      "file": "data/packs/final/coll_make.jsonl",
+      "zh": "在新环境里交朋友，需要主动一点。",
+      "old_en": "Making friends in a new place takes some effort.",
+      "new_en": "Making friends in a new place takes a bit of initiative.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 244,
+      "uid": "word_pairs_speak_talk-e64b08d2b8",
+      "file": "data/packs/final/word_pairs_speak_talk.jsonl",
+      "zh": "我们用英语讨论问题。",
+      "old_en": "We speak English to discuss the issues.",
+      "new_en": "We speak English to discuss problems.",
+      "decision": "manual_fix",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 245,
+      "uid": "phrasal_work_out-8e3a96b876",
+      "file": "data/packs/final/phrasal_work_out.jsonl",
+      "zh": "他们一起想办法解决交通问题。",
+      "old_en": "They worked out ways to solve the transportation problems together.",
+      "new_en": "They worked out ways to solve the traffic problems together.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    },
+    {
+      "audit_id": 247,
+      "uid": "grammar_so_such-5951c0779c",
+      "file": "data/packs/final/grammar_so_such.jsonl",
+      "zh": "这么难的问题，他一下就解出来了。",
+      "old_en": "The problem was so difficult, yet he solved it right away.",
+      "new_en": "It was such a difficult problem that he solved it right away.",
+      "decision": "accept_model",
+      "change_kind": "correction"
+    }
+  ]
+}
