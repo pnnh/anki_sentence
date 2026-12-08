@@ -22,3 +22,6 @@ data/imported.json
 # Anki exports and local build output
 exports/
 dist/
+
+# Audit run lock (transient)
+data/review_35b/*/.execution.lock
