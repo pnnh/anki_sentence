@@ -1,0 +1,18 @@
+.github/workflows/build.yml
+  h_6465a203f88bd5 64,70-71
+AGENTS.md
+  h_6465a203f88bd5 1-7
+scripts/coverage.py
+  h_6465a203f88bd5 7,56-66,226-245,247-249,252-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ef1f4b0b8aaef9957ca1fe9965b278c2c86a677a",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
