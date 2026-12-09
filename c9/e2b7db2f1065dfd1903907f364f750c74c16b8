@@ -1,0 +1,28 @@
+data/wordlists/ngsl_12/ATTRIBUTION.md
+  h_6465a203f88bd5 1-32
+data/wordlists/ngsl_12/NGSL_12_lemmatized.csv
+  h_6465a203f88bd5 1-2825
+data/wordlists/ngsl_12/NGSL_12_stats.csv
+  h_6465a203f88bd5 1-2810
+data/wordlists/ngsl_12/NGSL_12_supplementary.csv
+  h_6465a203f88bd5 1-52
+data/wordlists/ngsl_12/checksums.json
+  h_6465a203f88bd5 1-5
+scripts/coverage.py
+  h_6465a203f88bd5 12-13,104,120,133,137,144-160,188-206,210-211
+scripts/ngsl.py
+  h_6465a203f88bd5 1-198
+scripts/test_ngsl.py
+  h_6465a203f88bd5 1-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c9e2b7db2f1065dfd1903907f364f750c74c16b8",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
