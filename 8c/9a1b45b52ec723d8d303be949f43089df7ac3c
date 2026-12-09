@@ -1,0 +1,88 @@
+config/scenes.toml
+  h_6465a203f88bd5 686,838-867
+data/packs/final/discourse_at_least.jsonl
+  h_6465a203f88bd5 5-6
+data/packs/final/discourse_turns_out.jsonl
+  h_6465a203f88bd5 7
+data/packs/final/func_clarification.jsonl
+  h_6465a203f88bd5 3
+data/packs/final/func_complaints.jsonl
+  h_6465a203f88bd5 5
+data/packs/final/func_offers.jsonl
+  h_6465a203f88bd5 17-18
+data/packs/final/func_refusal.jsonl
+  h_6465a203f88bd5 3,18
+data/packs/final/func_suggestions.jsonl
+  h_6465a203f88bd5 6
+data/packs/final/grammar_causative.jsonl
+  h_6465a203f88bd5 11,13
+data/packs/final/grammar_first_conditional.jsonl
+  h_6465a203f88bd5 17
+data/packs/final/grammar_future_will.jsonl
+  h_6465a203f88bd5 8
+data/packs/final/grammar_indirect_questions.jsonl
+  h_6465a203f88bd5 9
+data/packs/final/grammar_modals_deduction.jsonl
+  h_6465a203f88bd5 5
+data/packs/final/grammar_modals_obligation.jsonl
+  h_6465a203f88bd5 15
+data/packs/final/grammar_passive.jsonl
+  h_6465a203f88bd5 4
+data/packs/final/grammar_present_perfect.jsonl
+  h_6465a203f88bd5 9
+data/packs/final/grammar_tag_questions.jsonl
+  h_6465a203f88bd5 19
+data/packs/final/grammar_third_conditional.jsonl
+  h_6465a203f88bd5 10
+data/packs/final/grammar_too_enough.jsonl
+  h_6465a203f88bd5 2,5
+data/packs/final/narrative_future_plans.jsonl
+  h_6465a203f88bd5 6
+data/packs/final/narrative_last_weekend.jsonl
+  h_6465a203f88bd5 2
+data/packs/final/narrative_neighbors_community.jsonl
+  h_6465a203f88bd5 1-20
+data/packs/final/narrative_news_tech.jsonl
+  h_6465a203f88bd5 1-20
+data/packs/final/phrasal_calm_down.jsonl
+  h_6465a203f88bd5 16,19
+data/packs/final/phrasal_get_up.jsonl
+  h_6465a203f88bd5 20
+data/packs/final/phrasal_work_out.jsonl
+  h_6465a203f88bd5 6
+data/packs/final/word_pairs_see_look_watch.jsonl
+  h_6465a203f88bd5 18
+data/packs/final/word_pairs_speak_talk.jsonl
+  h_6465a203f88bd5 13
+data/packs/patches/narrative_neighbors_community.jsonl
+  h_6465a203f88bd5 1-20
+data/packs/patches/narrative_news_tech.jsonl
+  h_6465a203f88bd5 1-20
+data/packs/plans/narrative_neighbors_community.json
+  h_6465a203f88bd5 1-146
+data/packs/plans/narrative_news_tech.json
+  h_6465a203f88bd5 1-146
+data/packs/polished/narrative_neighbors_community.jsonl
+  h_6465a203f88bd5 1-20
+data/packs/polished/narrative_news_tech.jsonl
+  h_6465a203f88bd5 1-20
+data/packs/sentences/narrative_neighbors_community.jsonl
+  h_6465a203f88bd5 1-20
+data/packs/sentences/narrative_news_tech.jsonl
+  h_6465a203f88bd5 1-20
+scripts/pack_patterns.py
+  h_6465a203f88bd5 427-433,569-570,756-757,892-893,1130-1140
+scripts/test_pack_patterns.py
+  h_6465a203f88bd5 91-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8c9a1b45b52ec723d8d303be949f43089df7ac3c",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
