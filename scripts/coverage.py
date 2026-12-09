@@ -9,6 +9,8 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
+from ngsl import iter_words, load_wordlist, summarize as summarize_ngsl
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "scenes.toml"
 
@@ -99,6 +101,7 @@ def main():
     dirs = args.data_dir or [str(ROOT / "data" / "sentences_polished"), str(ROOT / "data" / "packs" / "final")]
     scenes = {s["id"]: s for s in load_scenes()}
     records = load_records(dirs)
+    wordlist = load_wordlist()
 
     by_group = defaultdict(list)
     for rec in records:
@@ -114,7 +117,7 @@ def main():
 
     def summarize(recs):
         types = Counter(sentence_type(r["en"]) for r in recs)
-        tokens = [w.lower() for r in recs for w in WORD_RE.findall(r["en"])]
+        tokens = [w for r in recs for w in iter_words(r["en"])]
         bands = Counter(vocab_band(w) for w in tokens)
         low_words = Counter(w for w in tokens if vocab_band(w) == "low")
         structures = {
@@ -127,15 +130,33 @@ def main():
             "question_ratio": round(types["question"] / total, 3),
             "types": dict(types),
             "negation_ratio": round(negations / total, 3),
-            "avg_words": round(sum(len(WORD_RE.findall(r["en"])) for r in recs) / total, 1),
+            "avg_words": round(len(tokens) / total, 1),
             "vocab_share": {k: round(v / (len(tokens) or 1), 3) for k, v in sorted(bands.items())},
             "low_vocab_words": [w for w, _ in low_words.most_common(15)],
             "structures": structures,
+            "ngsl": summarize_ngsl(tokens, wordlist, include_missing=False),
         }
 
     for group, recs in sorted(by_group.items()):
         report["groups"][group] = summarize(recs)
     report["overall"] = summarize(records)
+
+    if args.data_dir:
+        datasets = {"merged": records}
+    else:
+        datasets = {
+            "base": load_records([str(ROOT / "data" / "sentences_polished")]),
+            "packs": load_records([str(ROOT / "data" / "packs" / "final")]),
+            "merged": records,
+        }
+    report["ngsl"] = {
+        "wordlist": "NGSL 1.2",
+        "source": "data/wordlists/ngsl_12",
+        "datasets": {},
+    }
+    for name, recs in datasets.items():
+        tokens = [w for r in recs for w in iter_words(r["en"])]
+        report["ngsl"]["datasets"][name] = {"cards": len(recs), **summarize_ngsl(tokens, wordlist)}
 
     out_dir = Path(args.report_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -164,9 +185,30 @@ def main():
     for name, count in sorted(o["structures"].items(), key=lambda kv: -kv[1]):
         lines.append(f"- {name}: {count}")
     lines += ["", "## 低频词（<4.0，出现最多）", "", ", ".join(o["low_vocab_words"]) or "-"]
+
+    labels = {"base": "基础库", "packs": "扩展包", "merged": "合并"}
+    ngsl_lines = ["## NGSL 1.2 词汇覆盖", ""]
+    ngsl_lines.append("| 数据集 | 卡片 | 词次 | 全表词次覆盖 | top-1000 | top-2000 | 全表词形覆盖 | 全表词元覆盖 |")
+    ngsl_lines.append("|---|---|---|---|---|---|---|---|")
+    for name, s in report["ngsl"]["datasets"].items():
+        full, top1k, top2k = s["all"], s["top_1000"], s["top_2000"]
+        ngsl_lines.append(
+            f"| {labels.get(name, name)} | {s['cards']} | {s['total']['tokens']} | "
+            f"{full['token_ratio']:.1%} | {top1k['token_ratio']:.1%} | {top2k['token_ratio']:.1%} | "
+            f"{full['token_type_ratio']:.1%} | {full['lemma_type_ratio']:.1%} |"
+        )
+    ngsl_lines += ["", "### 未覆盖词（不在全表，按出现次数）", ""]
+    for name, s in report["ngsl"]["datasets"].items():
+        top = ", ".join(f"{word}({count})" for word, count in s["missing"][:20]) or "-"
+        ngsl_lines.append(f"- {labels.get(name, name)}：{top}")
+    ngsl_lines += ["", "完整缺词清单见 `coverage.json` 的 `ngsl.datasets.<name>.missing`。"]
+    lines += [""] + ngsl_lines
+
     (out_dir / "coverage.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     print("\n".join(lines[: len(report["groups"]) + 5]))
+    print()
+    print("\n".join(ngsl_lines[: len(report["ngsl"]["datasets"]) + 6]))
     print(f"Report: {out_dir / 'coverage.md'}")
 
     if args.gate_group:
