@@ -683,7 +683,7 @@ micros = [
   { id = "question", zh = "转述问题" },
 ]
 
-# ── 个人叙事与观点：10 个主题 × 20 张 = 200 ─────────────────────────
+# ── 个人叙事与观点：12 个主题 × 20 张 = 240 ─────────────────────────
 
 [[scenes]]
 id = "narrative_daily_routine"
@@ -833,6 +833,36 @@ pattern = "wishes_regrets"
 micros = [
   { id = "wish", zh = "愿望" },
   { id = "regret", zh = "遗憾" },
+]
+
+[[scenes]]
+id = "narrative_news_tech"
+zh = "叙事·新闻与科技"
+en = "Narrative: News and Technology"
+group = "个人叙事"
+phase = 3
+target = 20
+mode = "narrative"
+pack = "narrative"
+pattern = "news_tech"
+micros = [
+  { id = "news", zh = "新闻话题" },
+  { id = "tech", zh = "科技生活" },
+]
+
+[[scenes]]
+id = "narrative_neighbors_community"
+zh = "叙事·邻里与社区"
+en = "Narrative: Neighbors and Community"
+group = "个人叙事"
+phase = 3
+target = 20
+mode = "narrative"
+pack = "narrative"
+pattern = "neighbors_community"
+micros = [
+  { id = "neighbors", zh = "邻里往来" },
+  { id = "community", zh = "社区生活" },
 ]
 
 [[scenes]]

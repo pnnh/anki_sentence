@@ -424,6 +424,13 @@ def passes_en(pattern, en):
             or bool(RELATION_RE.search(n))
     if pattern == "narrative_wishes_regrets":
         return bool(re.search(r"\b(wish|if only|should have|regret)\b", n))
+    if pattern == "narrative_news_tech":
+        return bool(re.search(
+            r"\b(i (?:read|heard|saw|learned|found out)|they (?:say|said|announce|announced)|"
+            r"people say|someone told me|(?:it|this) (?:turns|turned) out|apparently|according to|"
+            r"(?:is|are|was|were) said to|the news (?:says|said|reported)|the internet says)\b", n))
+    if pattern == "narrative_neighbors_community":
+        return bool(re.search(r"\b(although|even though|though)\b", n))
     if pattern == "present_continuous":
         return bool(re.search(
             r"\b(am|is|are)\s+(?:(?:not|still|just|now)\s+)?(?:\w+ing|busy\s+\w+ing)\b", n)) \
@@ -559,6 +566,8 @@ ZH_CHECKS = {
     "narrative_movies_books": r"(电影|书|小说|剧|纪录片|剧情片|片|演员|故事|结局|配乐|情节|季).{0,40}(觉得|感觉|不如|没有|比|更|好看|精彩|一般|失望|删|喜欢|满意|出彩|有意思|好听|值得|不错)|(觉得|感觉).{0,30}(电影|书|小说|剧|纪录片|剧情片)",
     "narrative_relationships": r"^(?=.*(朋友|同事|邻居|同学|认识|相处|家人|父母|哥哥|姐姐|妹妹|弟弟|室友))(?=.*(一直|总是|总|经常|每次|十年|多年|互相|每周|从小|无话不谈|最近|老))",
     "narrative_wishes_regrets": r"(希望|后悔|早知道|要是|如果).{0,30}(当初|当时|小时候|早|就|回到|没|学过)",
+    "narrative_news_tech": r"(听说|据说|新闻(上|里|中)?说|报道|看到.{0,8}新闻|网上(说|看到)|朋友(说|告诉)|原来)",
+    "narrative_neighbors_community": r"^(?=.*(虽然|虽说|尽管|即使|就算))(?=.*(但是|但|可是|不过|仍然|还是|依然|也))",
     "phrasal_get_up": r"(起床|起来|醒来|睡醒|叫醒|起不来)",
     "phrasal_put_on": r"(穿上|戴上|换上|脱下|脱掉|试穿|加.{0,2}件)",
     "phrasal_pick_up": r"(接|送|取|拿|搬|顺路|放到|放下|送到)",
@@ -744,6 +753,8 @@ LABELS = {
     "narrative_movies_books": "a media noun + an opinion or comparative",
     "narrative_relationships": "present perfect (have/has + participle) or a who/that clause",
     "narrative_wishes_regrets": "wish / if only / should have / regret (wishes or regrets about the past)",
+    "narrative_news_tech": "a hearsay phrase (I read/heard that, they said, it turns out, apparently)",
+    "narrative_neighbors_community": "a concession clause (although / even though / though)",
     "phrasal_get_up": "wake up or get up (phrasal verb)",
     "phrasal_put_on": "put on or take off (clothes or shoes)",
     "phrasal_pick_up": "pick up or drop off (a person or thing)",
@@ -878,6 +889,8 @@ ZH_HINTS = {
     "word_pairs_hope_wish": "希望…… / 但愿…… / 要是……就好了",
     "word_pairs_remember_remind": "记得…… / 提醒我…… / 想起来……",
     "word_pairs_win_earn": "赢了…… / 赢得…… / 挣……钱 / 赚…… / 打败……",
+    "narrative_news_tech": "听说…… / 据说…… / 新闻上说…… / 报道说…… / 原来……",
+    "narrative_neighbors_community": "虽然……但是…… / 尽管……还是…… / 虽说……不过……",
 }
 
 
@@ -1113,6 +1126,17 @@ ANGLES = {
         "希望小时候学过钢琴", "后悔昨天没去参加聚会", "早知道就早点出门了",
         "真希望能回到那一天", "后悔没有接受那份工作", "要是当时拍张照片就好了",
         "希望当初选了另一个专业",
+    ],
+    "narrative_news_tech": [
+        "看到一条让人意外的新闻", "跟朋友聊最近的新闻热点", "对一条新闻的怀疑或求证",
+        "一条新闻改变了原来的安排", "新闻里说的变化带来的影响", "刚换了新手机或新应用",
+        "新功能带来的方便", "担心科技泄露个人信息", "科技改变了工作或学习方式",
+        "对以后科技发展的期待",
+    ],
+    "narrative_neighbors_community": [
+        "和邻居日常互相照应", "邻居之间的小摩擦", "社区组织的活动或聚会", "帮邻居一个小忙",
+        "对新搬来的邻居的印象", "小区环境最近的变化", "跟物业或居委会反映问题",
+        "社区里的熟面孔", "照看老人孩子或注意安全", "对社区生活的总体看法",
     ],
     "phrasal_get_up": [
         "早上闹钟响了但不想起床", "周末睡到很晚才起", "早上叫孩子起床", "出差时早起赶车",

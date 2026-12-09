@@ -1,0 +1,146 @@
+{
+  "scene": "narrative_neighbors_community",
+  "pattern": "narrative_neighbors_community",
+  "items": [
+    {
+      "zh": "虽然昨天下雨了，他还是帮邻居收衣服。",
+      "angle": 1,
+      "angle_zh": "和邻居日常互相照应",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽说今天很忙，但她还是去给邻居送了汤。",
+      "angle": 1,
+      "angle_zh": "和邻居日常互相照应",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽然邻居平时很安静，但是昨晚他的音乐声吵醒了其他人。",
+      "angle": 2,
+      "angle_zh": "邻居之间的小摩擦",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "尽管他不喜欢狗，不过还是同意了让邻居的狗在他家后院玩耍。",
+      "angle": 2,
+      "angle_zh": "邻居之间的小摩擦",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽说天气不好，他们还是参加了社区的清洁日活动。",
+      "angle": 3,
+      "angle_zh": "社区组织的活动或聚会",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽然社区活动那天下雨，但来参加的人还是很多。",
+      "angle": 3,
+      "angle_zh": "社区组织的活动或聚会",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽然我不会修电脑，但我还是帮邻居联系了维修师傅。",
+      "angle": 4,
+      "angle_zh": "帮邻居一个小忙",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽然我做饭一般，但我还是给生病的邻居送了食材。",
+      "angle": 4,
+      "angle_zh": "帮邻居一个小忙",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽然新邻居很安静，不过我还是主动打了招呼。",
+      "angle": 5,
+      "angle_zh": "对新搬来的邻居的印象",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽然新邻居家里很乱，不过我去帮忙时没有说什么。",
+      "angle": 5,
+      "angle_zh": "对新搬来的邻居的印象",
+      "micro": "neighbors",
+      "micro_zh": "邻里往来"
+    },
+    {
+      "zh": "虽然小区的绿化变少了，不过大家还是喜欢在这里散步。",
+      "angle": 6,
+      "angle_zh": "小区环境最近的变化",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "虽说小区的垃圾箱满了，但是物业一直没有来清理。",
+      "angle": 6,
+      "angle_zh": "小区环境最近的变化",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "虽然我对小区的噪音问题很不满，但是还是写了信给物业。",
+      "angle": 7,
+      "angle_zh": "跟物业或居委会反映问题",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "尽管小区的门禁系统坏了，但是居委会一直没有派人来修。",
+      "angle": 7,
+      "angle_zh": "跟物业或居委会反映问题",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "虽然每天在小区里见到的老人很多，不过主动打招呼的人很少。",
+      "angle": 8,
+      "angle_zh": "社区里的熟面孔",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "虽说每天都见到小区里的清洁工，不过很少有人会说声谢谢。",
+      "angle": 8,
+      "angle_zh": "社区里的熟面孔",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "虽说今天下雨，他还是去帮助邻居照看孩子。",
+      "angle": 9,
+      "angle_zh": "照看老人孩子或注意安全",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "尽管社区的安全问题令人担忧，但他还是每天晚上散步。",
+      "angle": 9,
+      "angle_zh": "照看老人孩子或注意安全",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "虽说社区的活动不多，不过大家还是经常聚在一起聊天。",
+      "angle": 10,
+      "angle_zh": "对社区生活的总体看法",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    },
+    {
+      "zh": "尽管社区环境一般，不过大家还是相互帮助，关系很融洽。",
+      "angle": 10,
+      "angle_zh": "对社区生活的总体看法",
+      "micro": "community",
+      "micro_zh": "社区生活"
+    }
+  ]
+}
