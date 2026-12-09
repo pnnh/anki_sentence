@@ -1,0 +1,20 @@
+data/wordlists/ngsl_12/.gitattributes
+  h_6465a203f88bd5 1-2
+data/wordlists/ngsl_12/NGSL_12_lemmatized.csv
+  h_6465a203f88bd5 1-2825
+data/wordlists/ngsl_12/NGSL_12_stats.csv
+  h_6465a203f88bd5 1-2810
+data/wordlists/ngsl_12/NGSL_12_supplementary.csv
+  h_6465a203f88bd5 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c0e615d135cd64c47988d95b618486ee98b464c8",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
