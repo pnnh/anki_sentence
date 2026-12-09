@@ -191,8 +191,8 @@ git add .gitattributes
 版本标签必须符合 `vMAJOR.MINOR.PATCH`，可带预发布或构建元数据后缀（如 `v1.2.3-rc.1`、`v1.2.3+build.5`）。不合法（例如 `v1.2`）会让工作流失败。
 
 ```bash
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.1.0
+git push origin v1.1.0
 ```
 
 质检使用 `qc.py --fail-on-error`，存在 error 级别问题时会阻止构建和发布。
@@ -202,8 +202,8 @@ git push origin v1.0.0
 工作流用 `actions/attest-build-provenance` 为 `.apkg` 与数据 zip 生成构建来源证明。下载 Release 产物后可验证：
 
 ```bash
-gh attestation verify anki_sentence-v1.0.0.apkg --repo pnnh/anki_sentence
-gh attestation verify anki_sentence-v1.0.0-data.zip --repo pnnh/anki_sentence
+gh attestation verify anki_sentence-v1.1.0.apkg --repo pnnh/anki_sentence
+gh attestation verify anki_sentence-v1.1.0-data.zip --repo pnnh/anki_sentence
 ```
 
 校验文件完整性：
