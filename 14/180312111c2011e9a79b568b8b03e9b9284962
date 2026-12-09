@@ -1,0 +1,18 @@
+README.md
+  h_6465a203f88bd5 194-195,205-206
+config/scenes.toml
+  h_6465a203f88bd5 1
+docs/plan/2026-11-20-35b-review.md
+  h_6465a203f88bd5 489
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "14180312111c2011e9a79b568b8b03e9b9284962",
+  "prompts": {},
+  "humans": {
+    "h_6465a203f88bd5": {
+      "author": "larry <xspanni@gmail.com>"
+    }
+  }
+}
