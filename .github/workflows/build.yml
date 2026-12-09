@@ -61,12 +61,14 @@ jobs:
             --check-target \
             --fail-on-error
 
-      - name: Coverage report and new-scene gate
+      - name: Coverage report and gates
         run: |
           python scripts/coverage.py \
             --report-dir reports_coverage \
             --gate-group 新生活场景 \
             --max-question-ratio 0.4 \
+            --min-group-vocab 0.9 \
+            --min-group-cards 100 \
             --fail-on-gate
 
       - name: Build artifacts

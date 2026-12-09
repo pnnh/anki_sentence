@@ -4,6 +4,7 @@
 import argparse
 import json
 import re
+import sys
 import tomllib
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
@@ -52,6 +53,17 @@ def parse_args():
     p.add_argument("--report-dir", default=str(ROOT / "reports"))
     p.add_argument("--gate-group", action="append", default=[], help="group whose question ratio is gated")
     p.add_argument("--max-question-ratio", type=float, default=0.4)
+    p.add_argument(
+        "--min-group-vocab",
+        type=float,
+        help="NGSL 全表词次覆盖率下限，逐组检查；用于发现整组语域滑向生僻词",
+    )
+    p.add_argument(
+        "--min-group-cards",
+        type=int,
+        default=100,
+        help="卡片数低于此值的分组跳过 --min-group-vocab（默认 100）",
+    )
     p.add_argument("--fail-on-gate", action="store_true")
     return p.parse_args()
 
@@ -211,22 +223,35 @@ def main():
     print("\n".join(ngsl_lines[: len(report["ngsl"]["datasets"]) + 6]))
     print(f"Report: {out_dir / 'coverage.md'}")
 
-    if args.gate_group:
-        failed = []
-        for group in args.gate_group:
-            s = report["groups"].get(group)
-            if s is None:
-                print(f"gate: group '{group}' not found", file=__import__("sys").stderr)
-                failed.append(group)
-            elif s["question_ratio"] > args.max_question_ratio:
+    failed = []
+    for group in args.gate_group:
+        s = report["groups"].get(group)
+        if s is None:
+            print(f"gate: group '{group}' not found", file=sys.stderr)
+            failed.append(group)
+        elif s["question_ratio"] > args.max_question_ratio:
+            print(
+                f"gate: {group} question ratio {s['question_ratio']:.0%} > "
+                f"{args.max_question_ratio:.0%}",
+                file=sys.stderr,
+            )
+            failed.append(group)
+
+    if args.min_group_vocab is not None:
+        for group, s in report["groups"].items():
+            if s["cards"] < args.min_group_cards:
+                continue
+            ratio = s["ngsl"]["all"]["token_ratio"]
+            if ratio < args.min_group_vocab:
                 print(
-                    f"gate: {group} question ratio {s['question_ratio']:.0%} > "
-                    f"{args.max_question_ratio:.0%}",
-                    file=__import__("sys").stderr,
+                    f"gate: {group} NGSL coverage {ratio:.1%} < {args.min_group_vocab:.1%} "
+                    f"({s['cards']} cards)",
+                    file=sys.stderr,
                 )
                 failed.append(group)
-        if failed and args.fail_on_gate:
-            raise SystemExit(1)
+
+    if failed and args.fail_on_gate:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
